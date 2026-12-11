@@ -113,3 +113,27 @@ dialog::backdrop{background:#dce2ec9c}
 }
 
 #transfer-dialog h2{font-size:27px;line-height:1.2;letter-spacing:-.7px;margin:15px 0}.transfer-back{display:block;color:var(--blue);font-size:14px;line-height:1.5;text-underline-offset:3px;margin-top:18px}#transfer-dialog .primary-button{justify-content:center}
+
+/* Full-game collection and calm utility surfaces. */
+.phase-tabs{display:flex;gap:5px;margin:22px -4px 16px;overflow-x:auto;padding:4px;scrollbar-width:thin}
+.phase-tabs button{flex:1;min-width:55px;background:transparent;color:#718097;border-radius:13px;padding:10px 5px;font-size:12px;min-height:55px;border:1px solid transparent}
+.phase-tabs button small{display:block;font-size:9px;letter-spacing:1px;margin-bottom:5px;color:#8a95a4}
+.phase-tabs button[aria-pressed=true]{background:#e9edf8;border-color:#ced7ee;color:#425c9a}
+.chapter-tabs{display:flex;gap:8px}.chapter-tabs button{flex:1;min-height:48px;border-radius:12px;background:#eeefec;padding:9px 10px;display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.chapter-tabs small{font-size:11px;color:#7d8795}.chapter-tabs [aria-pressed=true]{background:#e6eaf6;box-shadow:inset 0 0 0 1px #bac8e6}
+.chapter-copy{font-size:13px;line-height:1.55;color:#718097;margin:17px 0}.level-grid{margin-top:16px}
+.secondary-button{display:block;width:100%;min-height:48px;margin-top:12px;border-radius:14px;background:#e9edf4;color:#526790;font-size:14px;padding:12px 15px;line-height:1.4}
+.secondary-button:hover{background:#dfe6f2}.secondary-button:disabled{opacity:.5}.primary-button:disabled{opacity:.45;box-shadow:none}
+.quiet-button{background:transparent;color:#5872a5;padding:8px 0;font-size:11px;min-height:44px;white-space:nowrap}
+.footnote{justify-content:space-between;gap:7px}.calm-copy{font-size:9px}.quiet-button span{margin-left:4px}
+.assist-balance{display:flex;gap:15px;align-items:center;background:#e9edf6;padding:18px;border-radius:16px;margin:20px 0;color:#526891}
+.assist-balance b{font-size:36px;font-weight:500;line-height:1}.assist-balance span{font-size:14px}.assist-balance small{font-size:11px;display:block;line-height:1.5;margin-top:3px}
+.site-link{font-size:13px;color:#5872a5;text-underline-offset:4px}.settings-actions{margin:22px 0}.settings-actions .primary-button{font-size:14px}
+@media(min-width:700px) and (min-height:600px){.calm-copy{font-size:11px}.quiet-button{font-size:12px}.phase-tabs button{font-size:14px;padding:12px}.chapter-copy{font-size:14px}}
+@media(max-width:360px){.header-actions{gap:0}.header-actions .icon-button{width:36px}.brand-wordmark{width:104px}.brand-mark{width:32px}.calm-copy{font-size:8px}.quiet-button{font-size:10px}dialog{padding:23px}.phase-tabs button{min-width:49px;font-size:11px}.chapter-tabs button{font-size:12px;padding:9px 7px}.chapter-tabs small{font-size:10px}}
+.footnote .quiet-button{pointer-events:auto}
+
+@media(max-height:740px) and (orientation:portrait){.footnote{height:44px}}
+.phase-tabs{margin-inline:-8px;scrollbar-width:none}.phase-tabs::-webkit-scrollbar{display:none}.phase-tabs button{min-width:0;padding-inline:2px}
+.chapter-tabs button{flex-direction:column;justify-content:center;gap:4px}.chapter-tabs button span{white-space:nowrap;font-size:12px}.chapter-tabs small{font-size:10px}
+@media(max-width:699px){.level-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.level-tile{font-size:18px}.level-tile small{font-size:10px}}

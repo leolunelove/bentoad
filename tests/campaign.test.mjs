@@ -4,8 +4,8 @@ import {readLevel,PHASES,restoreCampaign,campaignSave,restoreArrangement,restore
 const raw=JSON.parse(readFileSync(new URL('../src/levels.json',import.meta.url),'utf8'));
 const legacy=JSON.parse(readFileSync(new URL('./fixtures/legacy-36.json',import.meta.url),'utf8'));
 const levels=raw.map(readLevel),byId=id=>levels.findIndex(l=>l.id===id);
-assert.equal(levels.length,100);assert.equal(new Set(levels.map(l=>l.id)).size,100);assert.equal(PHASES.length,5);
-for(const phase of PHASES){const group=levels.filter(l=>l.phase===phase.id);assert.equal(group.length,20);assert.ok(levels.slice(phase.start,phase.end+1).every(l=>l.phase===phase.id));}
+assert.equal(levels.length,300);assert.equal(new Set(levels.map(l=>l.id)).size,300);assert.equal(PHASES.length,5);
+for(const phase of PHASES){const group=levels.filter(l=>l.phase===phase.id);assert.equal(group.length,60);assert.ok(levels.slice(phase.start,phase.end+1).every(l=>l.phase===phase.id));}
 for(let i=0;i<36;i++){
  const current=levels.find(l=>l.legacyIndex===i);assert.equal(current.id,`square-${String(i+1).padStart(3,'0')}`);assert.deepEqual(current.layout,legacy[i].layout,'Existing puzzle shapes and solutions retain their stable identity');
 }
@@ -35,4 +35,4 @@ for(const l of levels){assert.ok(l.pieces.length<=9);assert.equal(l.rotate,false
 const l=first,p=l.pieces[0].solution,occupied=l.pieces.map(piece=>({...piece.solution}));
 assert.equal(placementIssue(l,[],0,{x:-1,y:0,r:0}),'outside');assert.equal(placementIssue(l,occupied,0,{...p,x:1}),'overlap');assert.equal(placementIssue(l,[],0,p),null);
 assert.match(placementMessage('outside'),/inside/);assert.match(placementMessage('overlap'),/taken/);
-console.log(JSON.stringify({campaign_levels:100,legacy_save_round_trips:74,independent_board_and_history_round_trip:true,phase_sizes:PHASES.map(()=>20),status:'passed'}));
+console.log(JSON.stringify({campaign_levels:300,legacy_save_round_trips:74,independent_board_and_history_round_trip:true,phase_sizes:PHASES.map(()=>60),status:'passed'}));

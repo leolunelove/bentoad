@@ -70,6 +70,76 @@
   {
     "n": 4,
     "layout": [
+      "CAAA",
+      "CDAA",
+      "CDBB",
+      "CDBB"
+    ],
+    "rotate": false,
+    "id": "square-101",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "CBBD",
+      "CCBD",
+      "CCBD",
+      "AAAA"
+    ],
+    "rotate": false,
+    "id": "square-102",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "DCCB",
+      "DCCB",
+      "DABB",
+      "DAAB"
+    ],
+    "rotate": false,
+    "id": "square-103",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "DDDA",
+      "BBBA",
+      "BCBA",
+      "CCBA"
+    ],
+    "rotate": false,
+    "id": "square-104",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "AACD",
+      "AACD",
+      "BCCD",
+      "BBCC"
+    ],
+    "rotate": false,
+    "id": "square-105",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
       "AAAB",
       "ACBB",
       "CCCB",
@@ -85,6 +155,20 @@
   {
     "n": 4,
     "layout": [
+      "ADDB",
+      "AADB",
+      "CADB",
+      "CCDB"
+    ],
+    "rotate": false,
+    "id": "square-106",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
       "BCCD",
       "BCDD",
       "BDDA",
@@ -95,6 +179,62 @@
     "phase": 1,
     "tier": "Learn",
     "title": "Soft edges"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "DABB",
+      "DAAB",
+      "DCAB",
+      "CCCC"
+    ],
+    "rotate": false,
+    "id": "square-107",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "BAAA",
+      "BBBB",
+      "DDCB",
+      "DCCC"
+    ],
+    "rotate": false,
+    "id": "square-108",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "CCBB",
+      "ACBD",
+      "ACCD",
+      "AAAD"
+    ],
+    "rotate": false,
+    "id": "square-109",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "CCCB",
+      "ACCB",
+      "ADBB",
+      "ADDB"
+    ],
+    "rotate": false,
+    "id": "square-110",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
   },
   {
     "n": 4,
@@ -128,6 +268,34 @@
   {
     "n": 4,
     "layout": [
+      "DDCC",
+      "DDCC",
+      "BBCC",
+      "BAAA"
+    ],
+    "rotate": false,
+    "id": "square-111",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "DDDD",
+      "AACC",
+      "BAAC",
+      "BBCC"
+    ],
+    "rotate": false,
+    "id": "square-112",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
       "AAAB",
       "CCBB",
       "CDBD",
@@ -139,6 +307,48 @@
     "legacyIndex": 3,
     "phase": 1,
     "tier": "Learn"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "CAAA",
+      "CCDA",
+      "BBDA",
+      "BBDA"
+    ],
+    "rotate": false,
+    "id": "square-113",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "CCCD",
+      "CBDD",
+      "CBBD",
+      "AAAA"
+    ],
+    "rotate": false,
+    "id": "square-114",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "BAAA",
+      "BBDD",
+      "BCDD",
+      "BCCD"
+    ],
+    "rotate": false,
+    "id": "square-115",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
   },
   {
     "n": 4,
@@ -157,6 +367,90 @@
   {
     "n": 4,
     "layout": [
+      "CBAA",
+      "CBBA",
+      "CCBD",
+      "CDDD"
+    ],
+    "rotate": false,
+    "id": "square-116",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "AAAD",
+      "ADDD",
+      "BCCD",
+      "BBCC"
+    ],
+    "rotate": false,
+    "id": "square-117",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "BBBA",
+      "DBAA",
+      "DBAC",
+      "DCCC"
+    ],
+    "rotate": false,
+    "id": "square-118",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "AACC",
+      "BAAC",
+      "BDAA",
+      "BDDD"
+    ],
+    "rotate": false,
+    "id": "square-119",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "AAAA",
+      "DBAA",
+      "DBBC",
+      "DBCC"
+    ],
+    "rotate": false,
+    "id": "square-120",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "AACC",
+      "ADDC",
+      "ADDD",
+      "BBBD"
+    ],
+    "rotate": false,
+    "id": "square-121",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
       "CCBB",
       "CBBB",
       "CCAA",
@@ -167,6 +461,118 @@
     "phase": 1,
     "tier": "Learn",
     "title": "Room for one more"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "BBBA",
+      "BCBA",
+      "CCDA",
+      "CCDD"
+    ],
+    "rotate": false,
+    "id": "square-122",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "CBBB",
+      "CCBA",
+      "CAAA",
+      "CDDD"
+    ],
+    "rotate": false,
+    "id": "square-123",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "BBBC",
+      "BACC",
+      "BAAC",
+      "BDDD"
+    ],
+    "rotate": false,
+    "id": "square-124",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "AACC",
+      "ACCB",
+      "DDBB",
+      "DDDB"
+    ],
+    "rotate": false,
+    "id": "square-125",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "CCCC",
+      "BBCD",
+      "BAAD",
+      "BBAD"
+    ],
+    "rotate": false,
+    "id": "square-126",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "BBDD",
+      "CBDA",
+      "CBCA",
+      "CCCA"
+    ],
+    "rotate": false,
+    "id": "square-127",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "CBBB",
+      "CAAA",
+      "CADA",
+      "CCDD"
+    ],
+    "rotate": false,
+    "id": "square-128",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "CCDB",
+      "ACDB",
+      "ADDB",
+      "AABB"
+    ],
+    "rotate": false,
+    "id": "square-129",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
   },
   {
     "n": 4,
@@ -200,6 +606,20 @@
   {
     "n": 4,
     "layout": [
+      "BBCC",
+      "BDDC",
+      "DDAC",
+      "AAAC"
+    ],
+    "rotate": false,
+    "id": "square-130",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
       "BADD",
       "BACD",
       "BCCD",
@@ -210,6 +630,48 @@
     "phase": 1,
     "tier": "Learn",
     "title": "A small surprise"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "ADDC",
+      "AEEC",
+      "AECC",
+      "BBBB"
+    ],
+    "rotate": false,
+    "id": "square-131",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "EDDD",
+      "EBDC",
+      "EBCC",
+      "AAAA"
+    ],
+    "rotate": false,
+    "id": "square-132",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "AEEE",
+      "ACCB",
+      "CCBB",
+      "DDDD"
+    ],
+    "rotate": false,
+    "id": "square-133",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
   },
   {
     "n": 4,
@@ -242,6 +704,20 @@
   {
     "n": 4,
     "layout": [
+      "EEEA",
+      "DDAA",
+      "BCCA",
+      "BBCC"
+    ],
+    "rotate": false,
+    "id": "square-134",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
       "CABB",
       "CABE",
       "AAEE",
@@ -256,6 +732,62 @@
   {
     "n": 4,
     "layout": [
+      "DDDB",
+      "AAAB",
+      "EEAC",
+      "ECCC"
+    ],
+    "rotate": false,
+    "id": "square-135",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "CCCA",
+      "DEEA",
+      "DEBB",
+      "DDBB"
+    ],
+    "rotate": false,
+    "id": "square-136",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "CCCA",
+      "DDCA",
+      "DBBA",
+      "EEBB"
+    ],
+    "rotate": false,
+    "id": "square-137",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "CAAA",
+      "CEED",
+      "BBED",
+      "BBDD"
+    ],
+    "rotate": false,
+    "id": "square-138",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
       "BDAA",
       "BDDA",
       "BEEA",
@@ -266,6 +798,34 @@
     "phase": 1,
     "tier": "Learn",
     "title": "A closer fit"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "BEEC",
+      "BECC",
+      "BAAC",
+      "AADD"
+    ],
+    "rotate": false,
+    "id": "square-139",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
+  },
+  {
+    "n": 4,
+    "layout": [
+      "CCCD",
+      "BCDD",
+      "BEEA",
+      "BEEA"
+    ],
+    "rotate": false,
+    "id": "square-140",
+    "phase": 1,
+    "tier": "Learn",
+    "title": "A little discovery"
   },
   {
     "n": 4,
@@ -299,6 +859,21 @@
   {
     "n": 5,
     "layout": [
+      "CCCDD",
+      "CAADD",
+      "CEABB",
+      "CEABB",
+      "EEEBB"
+    ],
+    "rotate": false,
+    "id": "square-141",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
       "AABCC",
       "AABBC",
       "DDBEC",
@@ -311,6 +886,21 @@
     "legacyIndex": 9,
     "phase": 2,
     "tier": "Connect"
+  },
+  {
+    "n": 5,
+    "layout": [
+      "EEEAA",
+      "EAAAA",
+      "CCCCD",
+      "BBBCD",
+      "BBBDD"
+    ],
+    "rotate": false,
+    "id": "square-142",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
   },
   {
     "n": 5,
@@ -330,6 +920,81 @@
   {
     "n": 5,
     "layout": [
+      "DDAAA",
+      "DDDAE",
+      "CBAAE",
+      "CBBBE",
+      "CCCCE"
+    ],
+    "rotate": false,
+    "id": "square-143",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
+      "EEEEA",
+      "DAAAA",
+      "DDDBA",
+      "DDCBB",
+      "CCCCB"
+    ],
+    "rotate": false,
+    "id": "square-144",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
+      "CEEBB",
+      "CCEEB",
+      "CDDEB",
+      "AADDB",
+      "AAADD"
+    ],
+    "rotate": false,
+    "id": "square-145",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
+      "EEECC",
+      "EACCB",
+      "AABBB",
+      "AADBB",
+      "ADDDD"
+    ],
+    "rotate": false,
+    "id": "square-146",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
+      "BBBBA",
+      "BCEBA",
+      "CCEAA",
+      "CCEEE",
+      "CDDDD"
+    ],
+    "rotate": false,
+    "id": "square-147",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
       "AAAEE",
       "ACAEE",
       "CCADD",
@@ -341,6 +1006,66 @@
     "phase": 2,
     "tier": "Connect",
     "title": "A natural connection"
+  },
+  {
+    "n": 5,
+    "layout": [
+      "EEEBB",
+      "AAEBD",
+      "AACBD",
+      "CCCBD",
+      "CCDDD"
+    ],
+    "rotate": false,
+    "id": "square-148",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
+      "ECCCC",
+      "EDAAC",
+      "EDDAA",
+      "EDBAB",
+      "DDBBB"
+    ],
+    "rotate": false,
+    "id": "square-149",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
+      "BBBBA",
+      "BDDDA",
+      "DDAAA",
+      "DECCA",
+      "EEECC"
+    ],
+    "rotate": false,
+    "id": "square-150",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
+      "EBBBB",
+      "EEBAA",
+      "CEAAA",
+      "CCDAD",
+      "CDDDD"
+    ],
+    "rotate": false,
+    "id": "square-151",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
   },
   {
     "n": 5,
@@ -376,6 +1101,51 @@
   {
     "n": 5,
     "layout": [
+      "EBBBB",
+      "EECCD",
+      "AECDD",
+      "AACCD",
+      "AAADD"
+    ],
+    "rotate": false,
+    "id": "square-152",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
+      "CCCCA",
+      "CEAAA",
+      "EEDBB",
+      "EDDDB",
+      "EDDBB"
+    ],
+    "rotate": false,
+    "id": "square-153",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
+      "DDDBB",
+      "DBBBE",
+      "CCBEE",
+      "ACCCE",
+      "AAAAE"
+    ],
+    "rotate": false,
+    "id": "square-154",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
       "EDDDD",
       "EEEDB",
       "AAABB",
@@ -387,6 +1157,21 @@
     "phase": 2,
     "tier": "Connect",
     "title": "A little patience"
+  },
+  {
+    "n": 5,
+    "layout": [
+      "CAAAA",
+      "CCBAE",
+      "DCBAE",
+      "DDBEE",
+      "DDBBE"
+    ],
+    "rotate": false,
+    "id": "square-155",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
   },
   {
     "n": 5,
@@ -407,6 +1192,51 @@
   {
     "n": 5,
     "layout": [
+      "CCCBB",
+      "CDDAB",
+      "DDDAB",
+      "EEAAB",
+      "EEEAA"
+    ],
+    "rotate": false,
+    "id": "square-156",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
+      "ADDDD",
+      "AADCD",
+      "EACCB",
+      "EAACB",
+      "EEEBB"
+    ],
+    "rotate": false,
+    "id": "square-157",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
+      "EBBBB",
+      "EECCC",
+      "EEDAC",
+      "DEDAC",
+      "DDDAA"
+    ],
+    "rotate": false,
+    "id": "square-158",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
       "ABBBB",
       "ACBDD",
       "ACCCD",
@@ -423,6 +1253,36 @@
   {
     "n": 5,
     "layout": [
+      "CCDDD",
+      "CCDBD",
+      "ECABD",
+      "EAABB",
+      "EEAAB"
+    ],
+    "rotate": false,
+    "id": "square-159",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
+      "EEEBB",
+      "CAEAB",
+      "CAAAB",
+      "CCCDB",
+      "CDDDD"
+    ],
+    "rotate": false,
+    "id": "square-160",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 5,
+    "layout": [
       "DDDDA",
       "BBBDA",
       "BBAAA",
@@ -434,6 +1294,23 @@
     "phase": 2,
     "tier": "Connect",
     "title": "An open invitation"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "ABBBCC",
+      "AAABCC",
+      "ADDBBC",
+      "ADEEFC",
+      "DDEEFF",
+      "DEEFFF"
+    ],
+    "rotate": false,
+    "title": "The bigger picture",
+    "id": "square-011",
+    "legacyIndex": 10,
+    "phase": 2,
+    "tier": "Connect"
   },
   {
     "n": 6,
@@ -471,19 +1348,66 @@
   {
     "n": 6,
     "layout": [
-      "ABBBCC",
-      "AAABCC",
-      "ADDBBC",
-      "ADEEFC",
-      "DDEEFF",
-      "DEEFFF"
+      "EEEDDC",
+      "GEEDDC",
+      "GGGDDC",
+      "BBGACC",
+      "BBAAAA",
+      "FFFFAA"
     ],
     "rotate": false,
-    "title": "The bigger picture",
-    "id": "square-011",
-    "legacyIndex": 10,
+    "id": "square-161",
     "phase": 2,
-    "tier": "Connect"
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "FFGGDD",
+      "EFFGDD",
+      "EEGGCC",
+      "EECCCC",
+      "EABBBC",
+      "AAABBB"
+    ],
+    "rotate": false,
+    "id": "square-162",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "GGGCCC",
+      "GACCEE",
+      "GAAFFE",
+      "AAAAFE",
+      "BBFFFD",
+      "BBDDDD"
+    ],
+    "rotate": false,
+    "id": "square-163",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "FFDAAA",
+      "FFDDDA",
+      "BBBGAA",
+      "BEBGGG",
+      "BEECCG",
+      "BECCCC"
+    ],
+    "rotate": false,
+    "id": "square-164",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
   },
   {
     "n": 6,
@@ -504,6 +1428,70 @@
   {
     "n": 6,
     "layout": [
+      "AAAAFF",
+      "AEAEGF",
+      "DEEEGF",
+      "DDEGGG",
+      "DBBCGC",
+      "DBBCCC"
+    ],
+    "rotate": false,
+    "id": "square-165",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "CGGGBB",
+      "CCGBBE",
+      "CAAEEE",
+      "CDAAFE",
+      "DDAAFF",
+      "DDFFFF"
+    ],
+    "rotate": false,
+    "id": "square-166",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "DDDGFF",
+      "EEDGFF",
+      "EEDGGF",
+      "AADGCF",
+      "AAACCC",
+      "AABBBB"
+    ],
+    "rotate": false,
+    "id": "square-167",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "CDDDDA",
+      "CDDAAA",
+      "CCEEEA",
+      "GGBBEE",
+      "GGFBBE",
+      "GFFFBB"
+    ],
+    "rotate": false,
+    "id": "square-168",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
       "AAEEEE",
       "GAAFEE",
       "GDFFFE",
@@ -516,6 +1504,38 @@
     "phase": 2,
     "tier": "Connect",
     "title": "An unexpected neighbour"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "GGFFFF",
+      "GGGBBF",
+      "AGBBBD",
+      "AGCEBD",
+      "ACCEDD",
+      "ACCEEE"
+    ],
+    "rotate": false,
+    "id": "square-169",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "DDDBGG",
+      "CDDBBG",
+      "CDFBGG",
+      "CCFFFG",
+      "ECEAFF",
+      "EEEAAA"
+    ],
+    "rotate": false,
+    "id": "square-170",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
   },
   {
     "n": 6,
@@ -536,6 +1556,38 @@
   {
     "n": 6,
     "layout": [
+      "EBBBAA",
+      "EBBBBA",
+      "EEDDAA",
+      "FEDGGA",
+      "FFDCGG",
+      "FCCCGG"
+    ],
+    "rotate": false,
+    "id": "square-171",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "AAADDD",
+      "CAADFD",
+      "CCGGFF",
+      "BCCGEF",
+      "BCGGEE",
+      "BBGGEE"
+    ],
+    "rotate": false,
+    "id": "square-172",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
       "BGGEEE",
       "BBGEED",
       "BBGGDD",
@@ -552,6 +1604,54 @@
   {
     "n": 6,
     "layout": [
+      "BBBDFF",
+      "BBDDDF",
+      "GGDEEF",
+      "GGEEFF",
+      "CGGGAA",
+      "CCCCAA"
+    ],
+    "rotate": false,
+    "id": "square-173",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "CGGGGE",
+      "CCFFGE",
+      "CFFGGE",
+      "CDDDAE",
+      "BBDDAA",
+      "BBBDAA"
+    ],
+    "rotate": false,
+    "id": "square-174",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "BBBAAA",
+      "FBDDAA",
+      "FDDDDC",
+      "FEGGGC",
+      "FEGGGC",
+      "EEGCCC"
+    ],
+    "rotate": false,
+    "id": "square-175",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
       "CCCBBB",
       "CGBBAA",
       "GGFFFA",
@@ -564,6 +1664,54 @@
     "phase": 2,
     "tier": "Connect",
     "title": "A considered choice"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "BBCCCA",
+      "FBBBCA",
+      "FFEBAA",
+      "FEEEAA",
+      "EEGGDD",
+      "GGGGDD"
+    ],
+    "rotate": false,
+    "id": "square-176",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "FBBAAA",
+      "FBBBBA",
+      "FFDDBC",
+      "EGGDDC",
+      "EGGGGC",
+      "EEEGCC"
+    ],
+    "rotate": false,
+    "id": "square-177",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "BBBBCF",
+      "BDDCCF",
+      "BDCCFF",
+      "DDACFA",
+      "EEAAAA",
+      "EEGGGG"
+    ],
+    "rotate": false,
+    "id": "square-178",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
   },
   {
     "n": 6,
@@ -585,6 +1733,22 @@
   {
     "n": 6,
     "layout": [
+      "CCGGGG",
+      "CFGGBB",
+      "CFBBBE",
+      "FFFFEE",
+      "AADEEE",
+      "AADDDD"
+    ],
+    "rotate": false,
+    "id": "square-179",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
       "DDDDFF",
       "GGDDFF",
       "GGECFA",
@@ -601,6 +1765,22 @@
   {
     "n": 6,
     "layout": [
+      "AABBBB",
+      "AAEEEB",
+      "AEEDFB",
+      "CDDDFF",
+      "CCCGFG",
+      "CCCGGG"
+    ],
+    "rotate": false,
+    "id": "square-180",
+    "phase": 2,
+    "tier": "Connect",
+    "title": "Another connection"
+  },
+  {
+    "n": 6,
+    "layout": [
       "BBBFFA",
       "DBBFAA",
       "DEBFGA",
@@ -613,6 +1793,102 @@
     "phase": 3,
     "tier": "Compare",
     "title": "Look twice"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "DGGGGB",
+      "DDDGBB",
+      "AADGFB",
+      "AAEFFB",
+      "AEEFCC",
+      "EEFFCC"
+    ],
+    "rotate": false,
+    "id": "square-181",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "AAAABB",
+      "EEEABB",
+      "FDEGGB",
+      "FDDGGB",
+      "FDDDGC",
+      "FDCCCC"
+    ],
+    "rotate": false,
+    "id": "square-182",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "AEEDDD",
+      "AEDDCC",
+      "AEECCC",
+      "AAEFCG",
+      "BBFFGG",
+      "BBBFFG"
+    ],
+    "rotate": false,
+    "id": "square-183",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "DDDBBB",
+      "DEDDBF",
+      "DEEFFF",
+      "GGEAAA",
+      "GCECAA",
+      "GCCCCA"
+    ],
+    "rotate": false,
+    "id": "square-184",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "AAACCF",
+      "AACCFF",
+      "GGGGFE",
+      "BGBDDE",
+      "BBBDDE",
+      "BDDDEE"
+    ],
+    "rotate": false,
+    "id": "square-185",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "EBBCCC",
+      "EEBBCC",
+      "EEBBGG",
+      "AAABFG",
+      "DDAAFG",
+      "DDFFFF"
+    ],
+    "rotate": false,
+    "id": "square-186",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
   },
   {
     "n": 6,
@@ -634,6 +1910,54 @@
   {
     "n": 6,
     "layout": [
+      "FFFFDD",
+      "CFFBDD",
+      "CCCBDD",
+      "GGGBBB",
+      "AAGGEE",
+      "AAGEEE"
+    ],
+    "rotate": false,
+    "id": "square-187",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "CCABBB",
+      "CAAABB",
+      "CCADDB",
+      "GGADDB",
+      "GEEEEF",
+      "GGGFFF"
+    ],
+    "rotate": false,
+    "id": "square-188",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "BBBCAA",
+      "BECCAA",
+      "EECCAG",
+      "EECFFG",
+      "EEDDFG",
+      "DDDFFG"
+    ],
+    "rotate": false,
+    "id": "square-189",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
       "CCEFGG",
       "CCEFFG",
       "EEEEFG",
@@ -646,6 +1970,38 @@
     "phase": 3,
     "tier": "Compare",
     "title": "A similar shape"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "GEEEBB",
+      "GGEDBB",
+      "GGEDBF",
+      "GCDDBF",
+      "CCAAFF",
+      "CAAFFF"
+    ],
+    "rotate": false,
+    "id": "square-190",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "CCDDDD",
+      "CCDAAA",
+      "GGGAAF",
+      "EGGAFF",
+      "EGBAFF",
+      "EEBBBF"
+    ],
+    "rotate": false,
+    "id": "square-191",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
   },
   {
     "n": 6,
@@ -667,6 +2023,54 @@
   {
     "n": 6,
     "layout": [
+      "CCCDDD",
+      "CCFFED",
+      "ACFFED",
+      "AGFEED",
+      "AGGGGB",
+      "AGBBBB"
+    ],
+    "rotate": false,
+    "id": "square-192",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "EEDDDD",
+      "EEDFDB",
+      "EFFFFB",
+      "ECCCBB",
+      "AACBBG",
+      "AACGGG"
+    ],
+    "rotate": false,
+    "id": "square-193",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "FFFECC",
+      "GGFEEC",
+      "GGFEBC",
+      "DGGEBB",
+      "DDGAAB",
+      "DAAAAB"
+    ],
+    "rotate": false,
+    "id": "square-194",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
       "CAAAAG",
       "CABBBG",
       "CCCBBG",
@@ -684,6 +2088,22 @@
   {
     "n": 6,
     "layout": [
+      "BBBEGG",
+      "BBEEEG",
+      "DAAGGG",
+      "DAAGCC",
+      "DDFFCC",
+      "DFFCCC"
+    ],
+    "rotate": false,
+    "id": "square-195",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
       "DFFFGG",
       "DFDGGG",
       "DDDEEG",
@@ -697,6 +2117,22 @@
     "id": "square-014",
     "legacyIndex": 13,
     "phase": 3
+  },
+  {
+    "n": 6,
+    "layout": [
+      "BBAAAD",
+      "BBADDD",
+      "GEEEDC",
+      "GEFFFC",
+      "GEFFFC",
+      "GEECCC"
+    ],
+    "rotate": false,
+    "id": "square-196",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
   },
   {
     "n": 6,
@@ -750,6 +2186,22 @@
   {
     "n": 6,
     "layout": [
+      "AAAEEH",
+      "AAEEHH",
+      "GGGGHH",
+      "BBBCCC",
+      "BFFCDC",
+      "BFFDDD"
+    ],
+    "rotate": false,
+    "id": "square-197",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
       "FAAEEE",
       "FAAEDE",
       "FFBBDD",
@@ -767,6 +2219,70 @@
   {
     "n": 6,
     "layout": [
+      "CCCFFF",
+      "CHCGFA",
+      "HHHGAA",
+      "HEEGGA",
+      "BEEDDA",
+      "BBBDDD"
+    ],
+    "rotate": false,
+    "id": "square-198",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "FFEEHH",
+      "AFFEEH",
+      "AAAECH",
+      "GGADCC",
+      "GBDDDC",
+      "GBBBBC"
+    ],
+    "rotate": false,
+    "id": "square-199",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "HHCCCC",
+      "HGGGGC",
+      "HDFFAA",
+      "DDDFFA",
+      "BDBEEA",
+      "BBBEEA"
+    ],
+    "rotate": false,
+    "id": "square-200",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "AAHHHH",
+      "FAAHDD",
+      "FFFDDC",
+      "BFCCCC",
+      "BGGEEE",
+      "BBGGGE"
+    ],
+    "rotate": false,
+    "id": "square-201",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
       "AAADDD",
       "GAACCD",
       "GGHCFF",
@@ -779,6 +2295,70 @@
     "phase": 3,
     "tier": "Compare",
     "title": "Compare the corners"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "AADDDD",
+      "AADFFF",
+      "EEFFGG",
+      "BEEGGH",
+      "BBBCGH",
+      "BCCCHH"
+    ],
+    "rotate": false,
+    "id": "square-202",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "GGGGCC",
+      "GFCCCB",
+      "DFFBBB",
+      "DHFEBA",
+      "DHHEAA",
+      "DHEEAA"
+    ],
+    "rotate": false,
+    "id": "square-203",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "DDDBBB",
+      "DAACBB",
+      "AACCEF",
+      "GGGCEF",
+      "HGHCEF",
+      "HHHEEF"
+    ],
+    "rotate": false,
+    "id": "square-204",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "AACCFF",
+      "BAACCF",
+      "BBEECF",
+      "BHEEEF",
+      "HHHHGG",
+      "DDDDGG"
+    ],
+    "rotate": false,
+    "id": "square-205",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
   },
   {
     "n": 6,
@@ -800,6 +2380,22 @@
   {
     "n": 6,
     "layout": [
+      "BBGGGG",
+      "BBGHFF",
+      "DBHHFA",
+      "DDHEFA",
+      "CDCEEA",
+      "CCCEAA"
+    ],
+    "rotate": false,
+    "id": "square-206",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
       "BCCCGG",
       "BBFCGG",
       "BFFCHG",
@@ -816,6 +2412,54 @@
   {
     "n": 6,
     "layout": [
+      "HHHGGG",
+      "HFHBBG",
+      "FFDBBC",
+      "FDDCCC",
+      "AADDEC",
+      "AAAEEE"
+    ],
+    "rotate": false,
+    "id": "square-207",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "DDDDHE",
+      "BBHHHE",
+      "FBBAEE",
+      "FAAAGE",
+      "FACCGG",
+      "FFCCCG"
+    ],
+    "rotate": false,
+    "id": "square-208",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "BFFFAC",
+      "BBFAAC",
+      "GBBACC",
+      "GGGEEE",
+      "GHHDDE",
+      "HHDDDE"
+    ],
+    "rotate": false,
+    "id": "square-209",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
       "EEEAAF",
       "HHEAAF",
       "CHHDDF",
@@ -828,6 +2472,22 @@
     "phase": 3,
     "tier": "Compare",
     "title": "A subtle difference"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "HHHEEC",
+      "HDEECC",
+      "HDDDCC",
+      "GGDFFA",
+      "GFFFAA",
+      "GBBBBA"
+    ],
+    "rotate": false,
+    "id": "square-210",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
   },
   {
     "n": 6,
@@ -883,6 +2543,54 @@
   {
     "n": 6,
     "layout": [
+      "FFAAAE",
+      "FFAAEE",
+      "FCCEEB",
+      "HCGBBB",
+      "HCGGDD",
+      "HHHGDD"
+    ],
+    "rotate": false,
+    "id": "square-211",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "DDCAAA",
+      "DDCGGA",
+      "DCCEGB",
+      "HHCEGB",
+      "FHHEEB",
+      "FFFFEB"
+    ],
+    "rotate": false,
+    "id": "square-212",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "FFBBBC",
+      "FFFABC",
+      "GGAACC",
+      "GEEAAC",
+      "GGEEHH",
+      "DDDDHH"
+    ],
+    "rotate": false,
+    "id": "square-213",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
       "EEEEFF",
       "EAHHFF",
       "CAAHHH",
@@ -895,6 +2603,54 @@
     "phase": 3,
     "tier": "Compare",
     "title": "The right neighbour"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "GGGGBB",
+      "GDDFBB",
+      "DDCFFF",
+      "ECCFHH",
+      "ECCAHH",
+      "EEAAAH"
+    ],
+    "rotate": false,
+    "id": "square-214",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "GGGDDH",
+      "FFGDDH",
+      "CFBBHH",
+      "CFBBBH",
+      "CEEEAA",
+      "CCEAAA"
+    ],
+    "rotate": false,
+    "id": "square-215",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "BDDDDG",
+      "BBBDGG",
+      "ABHHGG",
+      "ACCHEE",
+      "ACFHEE",
+      "ACFFFF"
+    ],
+    "rotate": false,
+    "id": "square-216",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
   },
   {
     "n": 6,
@@ -916,6 +2672,70 @@
   {
     "n": 6,
     "layout": [
+      "CDHHHH",
+      "CDDFHA",
+      "CCDFAA",
+      "GGDFBA",
+      "GGEFBB",
+      "EEEEBB"
+    ],
+    "rotate": false,
+    "id": "square-217",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "BBBBFF",
+      "GGCBFF",
+      "GCCAEE",
+      "GHCAAE",
+      "HHDAAE",
+      "HDDDDE"
+    ],
+    "rotate": false,
+    "id": "square-218",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "FFFFCA",
+      "BBFCCA",
+      "BBBHCA",
+      "DDDHCA",
+      "EDHHHG",
+      "EEEGGG"
+    ],
+    "rotate": false,
+    "id": "square-219",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
+      "CCDDDD",
+      "CCHHFD",
+      "EEHHFA",
+      "BEHFFA",
+      "BEEFAA",
+      "BBGGGG"
+    ],
+    "rotate": false,
+    "id": "square-220",
+    "phase": 3,
+    "tier": "Compare",
+    "title": "A different possibility"
+  },
+  {
+    "n": 6,
+    "layout": [
       "CCCEEE",
       "CHCEED",
       "GHBBBD",
@@ -928,6 +2748,40 @@
     "phase": 3,
     "tier": "Compare",
     "title": "A careful comparison"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "DEEBBBG",
+      "DDEHBBG",
+      "DDEHHBG",
+      "FDECHGG",
+      "FDCCHGG",
+      "FFCCHAA",
+      "FFFCAAA"
+    ],
+    "rotate": false,
+    "id": "square-221",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "DDDAAAA",
+      "DDDACBB",
+      "DDGACCB",
+      "FGGGCBB",
+      "FGEECBH",
+      "FFEHHHH",
+      "FEEEEEH"
+    ],
+    "rotate": false,
+    "id": "square-222",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
   },
   {
     "n": 7,
@@ -967,6 +2821,91 @@
   {
     "n": 7,
     "layout": [
+      "CCCGGBB",
+      "FCCCGBB",
+      "FCFHGBB",
+      "FFFHGEE",
+      "AAAHHHE",
+      "AADDEEE",
+      "DDDDDEE"
+    ],
+    "rotate": false,
+    "id": "square-223",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "GGAAHHH",
+      "GAAHHEE",
+      "GDAAHHE",
+      "GDAABBE",
+      "DDBBBCE",
+      "DDBFCCC",
+      "FFFFFCC"
+    ],
+    "rotate": false,
+    "id": "square-224",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "BBBFFFF",
+      "BAAAFFC",
+      "BBAAFHC",
+      "EBADDHC",
+      "EEGDDHC",
+      "EGGGDHC",
+      "EGGGGHH"
+    ],
+    "rotate": false,
+    "id": "square-225",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "AADDDCC",
+      "AAADCCH",
+      "AFDDCHH",
+      "AFDGGGH",
+      "AFEBGHH",
+      "FFEBGGG",
+      "EEEBBBB"
+    ],
+    "rotate": false,
+    "id": "square-226",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "HHHHHEE",
+      "HBBCEEE",
+      "HBCCCCC",
+      "BBFFFCA",
+      "GGDDFCA",
+      "GGGDFFA",
+      "DDDDFAA"
+    ],
+    "rotate": false,
+    "id": "square-227",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
       "HHHHCCC",
       "HGHHFCC",
       "GGGFFFC",
@@ -1002,6 +2941,57 @@
   {
     "n": 7,
     "layout": [
+      "HHHHFFF",
+      "DDHDCCF",
+      "DDDDCCF",
+      "GBDCCAE",
+      "GBBAAAE",
+      "GGBAEAE",
+      "GGBBEEE"
+    ],
+    "rotate": false,
+    "id": "square-228",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "EEEDDFF",
+      "BBEEDFF",
+      "BDDDDFF",
+      "BBHDGGA",
+      "BHHGGAA",
+      "CCHHGAA",
+      "CCCCCAA"
+    ],
+    "rotate": false,
+    "id": "square-229",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "DDDCCCC",
+      "DADGGGC",
+      "AAGGGCC",
+      "AAHGBBC",
+      "FFHBBBB",
+      "FFHHEEE",
+      "FFFHEEE"
+    ],
+    "rotate": false,
+    "id": "square-230",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
       "BBBBHHC",
       "BBBHHCC",
       "GGEEHCC",
@@ -1016,6 +3006,23 @@
     "id": "square-030",
     "legacyIndex": 29,
     "phase": 4
+  },
+  {
+    "n": 7,
+    "layout": [
+      "CCHHEEE",
+      "CCHEEEE",
+      "CHHHHEG",
+      "DDFFHGG",
+      "DDDFGGB",
+      "DAFFGGB",
+      "AAAABBB"
+    ],
+    "rotate": false,
+    "id": "square-231",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
   },
   {
     "n": 7,
@@ -1055,6 +3062,23 @@
   {
     "n": 7,
     "layout": [
+      "FFFDDDD",
+      "FFFGEDD",
+      "FGFGEEE",
+      "AGGGCCE",
+      "AABBCCC",
+      "ABBBBCH",
+      "AAAHHHH"
+    ],
+    "rotate": false,
+    "id": "square-232",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
       "HHHFBBB",
       "HHHFFBB",
       "EDHFFBB",
@@ -1068,6 +3092,74 @@
     "phase": 4,
     "tier": "Plan",
     "title": "One piece ahead"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "CHHHHHD",
+      "CGGGGHD",
+      "CGCFDDD",
+      "CCCFFDD",
+      "CAEEFFF",
+      "AAEEEBB",
+      "AAABBBB"
+    ],
+    "rotate": false,
+    "id": "square-233",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "EEEEEGG",
+      "CCCCGGG",
+      "CBBCBBH",
+      "DDBBBHH",
+      "DDDFHHH",
+      "DFFFAAH",
+      "DFAAAAA"
+    ],
+    "rotate": false,
+    "id": "square-234",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "BBBBGGG",
+      "BBFFCCG",
+      "HBBFFCG",
+      "HHFFDCC",
+      "AHFDDCE",
+      "AHADDDE",
+      "AAAEEEE"
+    ],
+    "rotate": false,
+    "id": "square-235",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "BBBBADD",
+      "BBAAAAD",
+      "FFFHADD",
+      "FFCHHHE",
+      "GCCHHHE",
+      "GCCCCCE",
+      "GGGEEEE"
+    ],
+    "rotate": false,
+    "id": "square-236",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
   },
   {
     "n": 7,
@@ -1107,6 +3199,57 @@
   {
     "n": 7,
     "layout": [
+      "GGDDDEE",
+      "GDDDEEE",
+      "GGGBBFF",
+      "AHHBBBF",
+      "AAHCCFF",
+      "AAHHCCF",
+      "AAHCCCF"
+    ],
+    "rotate": false,
+    "id": "square-237",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "CCCCHHB",
+      "ECECHHB",
+      "EEEFHBB",
+      "EEFFBBA",
+      "GGFDDDA",
+      "GGFDADA",
+      "GGGGAAA"
+    ],
+    "rotate": false,
+    "id": "square-238",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "AAAEEEE",
+      "AAEEFFE",
+      "AHHHHFE",
+      "DHBHFFC",
+      "DHBBBCC",
+      "DDDDBCC",
+      "GGGGGCC"
+    ],
+    "rotate": false,
+    "id": "square-239",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
       "HHHHHEE",
       "FFHHEEE",
       "FFFFDDD",
@@ -1120,6 +3263,40 @@
     "phase": 4,
     "tier": "Plan",
     "title": "Think it through"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "HHCGGGG",
+      "HCCEGGF",
+      "HHCEEEF",
+      "DCCEBEF",
+      "DDDBBFF",
+      "AADDBFF",
+      "AAADBBB"
+    ],
+    "rotate": false,
+    "id": "square-240",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "DDDDDBH",
+      "DDBBBBH",
+      "GGGBFHH",
+      "EGGGFHH",
+      "EEGAFFF",
+      "EEAACCC",
+      "AAAAACC"
+    ],
+    "rotate": false,
+    "id": "square-241",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
   },
   {
     "n": 7,
@@ -1141,6 +3318,23 @@
   {
     "n": 7,
     "layout": [
+      "AAEEHHH",
+      "AAEEEHH",
+      "AEECCCC",
+      "ADECCBB",
+      "DDFFFFB",
+      "DDDGFBB",
+      "GGGGFFB"
+    ],
+    "rotate": false,
+    "id": "square-242",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
       "CBBBEEA",
       "CCBFEEA",
       "CCBFEEA",
@@ -1155,6 +3349,40 @@
     "id": "square-029",
     "legacyIndex": 28,
     "phase": 4
+  },
+  {
+    "n": 7,
+    "layout": [
+      "DDGGGGG",
+      "DDDHHHG",
+      "FFDHEEE",
+      "FFFHAAE",
+      "BBBHAAE",
+      "BCBCAEE",
+      "BCCCAAA"
+    ],
+    "rotate": false,
+    "id": "square-243",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "HHHCCCC",
+      "HHGGDDC",
+      "HGGGDDD",
+      "HBBBFFF",
+      "AABFFEF",
+      "ABBEFEF",
+      "AABEEEE"
+    ],
+    "rotate": false,
+    "id": "square-244",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
   },
   {
     "n": 7,
@@ -1193,6 +3421,57 @@
   {
     "n": 7,
     "layout": [
+      "FFFAAAA",
+      "FFCCCCA",
+      "FBBBBCA",
+      "DDDBBHH",
+      "DIIBHHE",
+      "DGIIIHE",
+      "GGGGIEE"
+    ],
+    "rotate": false,
+    "id": "square-245",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "GGGGGDD",
+      "GGFBDDE",
+      "FFFBDEE",
+      "FCFBEEA",
+      "CCIBBEA",
+      "CCIIHEA",
+      "IIIHHHA"
+    ],
+    "rotate": false,
+    "id": "square-246",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "AHHHGBB",
+      "AHGGGBB",
+      "AHHHIIB",
+      "AADIIIF",
+      "CDDIFFF",
+      "CDDDDEF",
+      "CCCEEEE"
+    ],
+    "rotate": false,
+    "id": "square-247",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
       "BBBBBGG",
       "AABGGGG",
       "AAFCCCC",
@@ -1203,6 +3482,40 @@
     ],
     "rotate": false,
     "id": "square-082",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "EEFBBBB",
+      "EEFBBHH",
+      "EEFFBHC",
+      "EDAAHHC",
+      "DDAAAIC",
+      "GDIIIIC",
+      "GGGICCC"
+    ],
+    "rotate": false,
+    "id": "square-248",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "HHGGGFF",
+      "HHHGGIF",
+      "EEHIIIF",
+      "EIIIFFF",
+      "ECDDDDD",
+      "CCAABBB",
+      "CAAABBB"
+    ],
+    "rotate": false,
+    "id": "square-249",
     "phase": 4,
     "tier": "Plan",
     "title": "Room for a plan"
@@ -1227,6 +3540,40 @@
   {
     "n": 7,
     "layout": [
+      "EEEEGGC",
+      "DDDEGGC",
+      "FDGGGCC",
+      "FFAAABB",
+      "FFFAIBB",
+      "HHAAIBB",
+      "HHIIIIB"
+    ],
+    "rotate": false,
+    "id": "square-250",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "FFFCCCC",
+      "FEEEICA",
+      "DDEEIAA",
+      "DEEIIIA",
+      "DGHHBIA",
+      "GGGHBIB",
+      "HHHHBBB"
+    ],
+    "rotate": false,
+    "id": "square-251",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
       "AAAADDD",
       "CAIDDHD",
       "CCIHHHD",
@@ -1240,6 +3587,74 @@
     "phase": 4,
     "tier": "Plan",
     "title": "A thoughtful fit"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "AFFFDDI",
+      "AFFFGDI",
+      "AFHGGDI",
+      "AAHEGGI",
+      "CHHEEBI",
+      "CCEEEBB",
+      "CCCEBBB"
+    ],
+    "rotate": false,
+    "id": "square-252",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "BHHHHHE",
+      "BDDGGHE",
+      "BDDGEEE",
+      "BFDGEAA",
+      "FFGGECA",
+      "FFIICCA",
+      "FFIIICC"
+    ],
+    "rotate": false,
+    "id": "square-253",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "HGGGGEE",
+      "HGBBBBE",
+      "HGBFFFE",
+      "HAICFDE",
+      "AAICCDE",
+      "AAICCDD",
+      "AIIIDDD"
+    ],
+    "rotate": false,
+    "id": "square-254",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "GGGGDDD",
+      "IIIICDD",
+      "IBBCCCD",
+      "BBFCFFF",
+      "ABFFFHH",
+      "AAAAEHH",
+      "EEEEEHH"
+    ],
+    "rotate": false,
+    "id": "square-255",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
   },
   {
     "n": 7,
@@ -1261,6 +3676,91 @@
   {
     "n": 7,
     "layout": [
+      "HHHHGGG",
+      "HBDDDFG",
+      "ABBDDFG",
+      "ABCCDFF",
+      "ABCCCEF",
+      "AACIIEE",
+      "AACIIIE"
+    ],
+    "rotate": false,
+    "id": "square-256",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "FFFBBGG",
+      "FFFBBBG",
+      "HAAAAAG",
+      "HDDDIIG",
+      "HHDCIII",
+      "HHDCCCI",
+      "HDDEEEE"
+    ],
+    "rotate": false,
+    "id": "square-257",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "GGGGBBB",
+      "GEEEBCB",
+      "GAEEBCD",
+      "AAEECCD",
+      "FAAAICD",
+      "FFHHIID",
+      "FFHHHID"
+    ],
+    "rotate": false,
+    "id": "square-258",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "DDDGGII",
+      "DGGGGGI",
+      "BBBFAII",
+      "BBFFACI",
+      "BEEFACC",
+      "EEHHAAC",
+      "EEHHAAC"
+    ],
+    "rotate": false,
+    "id": "square-259",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
+      "AFFFFEE",
+      "AAGFFFE",
+      "AAGGGGE",
+      "ACDDIII",
+      "CCDBBBI",
+      "HCDHBBI",
+      "HHHHHBI"
+    ],
+    "rotate": false,
+    "id": "square-260",
+    "phase": 4,
+    "tier": "Plan",
+    "title": "Room for a plan"
+  },
+  {
+    "n": 7,
+    "layout": [
       "GGGIIII",
       "AGAAIEE",
       "AAAAEEH",
@@ -1278,20 +3778,20 @@
   {
     "n": 8,
     "layout": [
-      "HHHHFFFF",
-      "HHHFFFGF",
-      "EEEEGGGF",
-      "EAAEGBGG",
-      "EAAEGBCC",
-      "AAADBBBC",
-      "DDADBCBC",
-      "DDDDBCCC"
+      "CCCCHHFF",
+      "CCCAHHFF",
+      "EEAAHHFF",
+      "BEAAAHFF",
+      "BEEEAHGG",
+      "BEEEDDGG",
+      "BBBDDDDG",
+      "BBBDGGGG"
     ],
     "rotate": false,
     "tier": "Master",
-    "title": "The long way around",
-    "id": "square-031",
-    "legacyIndex": 30,
+    "title": "An intricate balance",
+    "id": "square-032",
+    "legacyIndex": 31,
     "phase": 5
   },
   {
@@ -1316,20 +3816,255 @@
   {
     "n": 8,
     "layout": [
-      "CCCCHHFF",
-      "CCCAHHFF",
-      "EEAAHHFF",
-      "BEAAAHFF",
-      "BEEEAHGG",
-      "BEEEDDGG",
-      "BBBDDDDG",
-      "BBBDGGGG"
+      "AADDHHHH",
+      "AADDDDDH",
+      "AAADGGGH",
+      "EAEGGHHH",
+      "EAEEGGHB",
+      "EEEECBBB",
+      "EFFFCCCB",
+      "FFFFCCBB"
+    ],
+    "rotate": false,
+    "id": "square-261",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "BBBBAHHH",
+      "BBBAAAHH",
+      "FFEEEAAH",
+      "FFEEEEAH",
+      "FFFDEGGG",
+      "FDDDEGGC",
+      "FFDCCGCC",
+      "DDDCCCCC"
+    ],
+    "rotate": false,
+    "id": "square-262",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "GGGEAAAA",
+      "GGGEEEEA",
+      "BGEEFEAA",
+      "BGBEFFFF",
+      "BBBBFFFD",
+      "CHHHHDFD",
+      "CCHHHDDD",
+      "CCCCDDDD"
+    ],
+    "rotate": false,
+    "id": "square-263",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "BBBBFFFH",
+      "BBBFFHFH",
+      "BEEGGHHH",
+      "BEEGGHHA",
+      "CEEDGGHA",
+      "CEEDAGAA",
+      "CEEDAAAA",
+      "CCCDDDDA"
+    ],
+    "rotate": false,
+    "id": "square-264",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "HHHHFFFF",
+      "HHHFFFGF",
+      "EEEEGGGF",
+      "EAAEGBGG",
+      "EAAEGBCC",
+      "AAADBBBC",
+      "DDADBCBC",
+      "DDDDBCCC"
     ],
     "rotate": false,
     "tier": "Master",
-    "title": "An intricate balance",
-    "id": "square-032",
-    "legacyIndex": 31,
+    "title": "The long way around",
+    "id": "square-031",
+    "legacyIndex": 30,
+    "phase": 5
+  },
+  {
+    "n": 8,
+    "layout": [
+      "CCBBBBEE",
+      "CCDDDBBE",
+      "CCDADEEE",
+      "CCDADEEE",
+      "GGDAAAAA",
+      "GGHHAFFF",
+      "GGHHHFFF",
+      "GGGGHHHF"
+    ],
+    "rotate": false,
+    "id": "square-265",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "HHCCCAAA",
+      "HHCFFFAA",
+      "HCCCCFAA",
+      "HBBBCFEE",
+      "GGBBFFEE",
+      "GBBBEEEE",
+      "GBGGEEDD",
+      "GGGDDDDD"
+    ],
+    "rotate": false,
+    "id": "square-266",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "EGGBBBBB",
+      "EEGGGBFF",
+      "EGGCCBBF",
+      "EGGCCFFF",
+      "EEGCCCHF",
+      "DDDACCHF",
+      "DDDAAAHH",
+      "DDAAAHHH"
+    ],
+    "rotate": false,
+    "id": "square-267",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "GEEEEEFF",
+      "GGEEEEFF",
+      "GCCBBBFF",
+      "GGCBBDFD",
+      "HGCCBDFD",
+      "HHCCCDDD",
+      "HHHHAAAA",
+      "HHHAAAAA"
+    ],
+    "rotate": false,
+    "id": "square-268",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "CCCCAAAA",
+      "FCCDDDDA",
+      "FFBBDEEA",
+      "FFBDDEEA",
+      "FFBBBEAA",
+      "FBBHEEHH",
+      "GGBHHEEH",
+      "GGGGHHHH"
+    ],
+    "rotate": false,
+    "id": "square-269",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "HHHHDDDG",
+      "HHDDDDGG",
+      "HCCDEAAG",
+      "CCEDEAAG",
+      "CEEEEAGG",
+      "CCFEBAAA",
+      "CFFFBABA",
+      "FFFBBBBB"
+    ],
+    "rotate": false,
+    "id": "square-270",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "HHHDDDDG",
+      "HEEEGDDG",
+      "HHEEGGGG",
+      "HHECAAAG",
+      "HEECCCAA",
+      "FFFCCBBA",
+      "FFFCBBBA",
+      "FFFCCCBA"
+    ],
+    "rotate": false,
+    "id": "square-271",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "EEEEHGGG",
+      "EEECHGGG",
+      "ECECHGBB",
+      "ECCCHHHB",
+      "DCCCFBBB",
+      "DDDFFABB",
+      "DFFFFABA",
+      "DDDFFAAA"
+    ],
+    "rotate": false,
+    "id": "square-272",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "GGCCEEDD",
+      "GGCCEEDD",
+      "GGCEEHHD",
+      "IGCEEHHD",
+      "IICBAHHD",
+      "IBBBAHFF",
+      "IBBAAAFF",
+      "IBBAAFFF"
+    ],
+    "rotate": false,
+    "tier": "Master",
+    "title": "The final tangle",
+    "id": "square-035",
+    "legacyIndex": 34,
     "phase": 5
   },
   {
@@ -1354,21 +4089,398 @@
   {
     "n": 8,
     "layout": [
-      "GGCCEEDD",
-      "GGCCEEDD",
-      "GGCEEHHD",
-      "IGCEEHHD",
-      "IICBAHHD",
-      "IBBBAHFF",
-      "IBBAAAFF",
-      "IBBAAFFF"
+      "CCCCCGGG",
+      "DCCFGGGG",
+      "DFFFIIBG",
+      "DDFFIBBB",
+      "DDFIIBBB",
+      "HHFAIIEB",
+      "HAAAEEEE",
+      "HHHAAAEE"
     ],
     "rotate": false,
+    "id": "square-273",
+    "phase": 5,
     "tier": "Master",
-    "title": "The final tangle",
-    "id": "square-035",
-    "legacyIndex": 34,
-    "phase": 5
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "FFFCCCCC",
+      "FFFFCEAC",
+      "HDDEEEAA",
+      "HDDDEAAB",
+      "HHHDEEAB",
+      "IHGDDBBB",
+      "IIGGGGGB",
+      "IIIIGGBB"
+    ],
+    "rotate": false,
+    "id": "square-274",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "HHHHDDBB",
+      "GHHDDDBB",
+      "GHDDDIBB",
+      "GGFFIIBA",
+      "GCFIIIAA",
+      "GCFFEAAA",
+      "CCFFEEAA",
+      "CCFEEEEE"
+    ],
+    "rotate": false,
+    "id": "square-275",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "GGGDDDHH",
+      "GGGCCDDH",
+      "GCCCFDDH",
+      "ACCFFFHH",
+      "AAFFBFFH",
+      "AAAABBBI",
+      "EEEABBBI",
+      "EEEEIIII"
+    ],
+    "rotate": false,
+    "id": "square-276",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "CCCBEDDD",
+      "CCCBEEDD",
+      "CHBBEEDD",
+      "CHBBEAAA",
+      "HHHBFFAA",
+      "GGHFFIAA",
+      "GFFFFIIA",
+      "GGGGIIII"
+    ],
+    "rotate": false,
+    "id": "square-277",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "HHHBBBBF",
+      "HHHHFBBF",
+      "CCEHFFFF",
+      "CCEEIIII",
+      "CCEEEEAI",
+      "GCEDAAAI",
+      "GGGDADAI",
+      "GGGDDDAA"
+    ],
+    "rotate": false,
+    "id": "square-278",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "DDDDAAAA",
+      "DIDAAEAF",
+      "DIIEEEFF",
+      "DIIECCFF",
+      "HHIECCFF",
+      "BHHEECGG",
+      "BBHHHCCG",
+      "BBBBHGGG"
+    ],
+    "rotate": false,
+    "id": "square-279",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "IIAAFFFF",
+      "IAAAEEFF",
+      "IAAAEEEB",
+      "IIIHCCEB",
+      "HHIHCCCB",
+      "GHHHCBBB",
+      "GGHDCBBD",
+      "GGGDDDDD"
+    ],
+    "rotate": false,
+    "id": "square-280",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "CCCCGGHH",
+      "ICICGBBH",
+      "IIIGGBBH",
+      "DIIGBBEH",
+      "DDIGBEEH",
+      "DDDDBEEE",
+      "AAAFFFFE",
+      "AAAAFFFF"
+    ],
+    "rotate": false,
+    "id": "square-281",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "AAFFFFFG",
+      "AAFFGGGG",
+      "AAAFGDGD",
+      "BABBGDDD",
+      "BBBHHDEE",
+      "CBBHHEEE",
+      "CHHHHEII",
+      "CCCCIIII"
+    ],
+    "rotate": false,
+    "id": "square-282",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "IIIHHHGG",
+      "IAAHHFFG",
+      "IIAAHFFG",
+      "IAAAHFGG",
+      "IDEEEFFC",
+      "DDDBEECC",
+      "DBBBEEEC",
+      "DBBBCCCC"
+    ],
+    "rotate": false,
+    "id": "square-283",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "IIFAAEEE",
+      "IIFFAEEE",
+      "IIFAAAED",
+      "HIFFBADD",
+      "HCCBBADD",
+      "HHCCBGGD",
+      "HHCCBGGG",
+      "HHCBBGGG"
+    ],
+    "rotate": false,
+    "id": "square-284",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "AAFFFFDD",
+      "AAAHHFFD",
+      "AGAGHHDD",
+      "GGGGHHDD",
+      "BBGGHEEC",
+      "BBBIHEEC",
+      "BIBIEECC",
+      "BIIICCCC"
+    ],
+    "rotate": false,
+    "id": "square-285",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "BBBCCDGG",
+      "BBBCCDDG",
+      "BBCCDDGG",
+      "FFFCDGGH",
+      "FIFADDHH",
+      "FIFAEEHH",
+      "IIIAAEEH",
+      "IIIAAEEE"
+    ],
+    "rotate": false,
+    "id": "square-286",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "DDDBBBBB",
+      "DEDDDBGG",
+      "DEEEGGGC",
+      "EEAAGCCC",
+      "IAAFFFCC",
+      "IAAAFHHC",
+      "IAIFFFHC",
+      "IIIFHHHH"
+    ],
+    "rotate": false,
+    "id": "square-287",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "IIIIFCCC",
+      "EIEIFCFC",
+      "EEEFFFFC",
+      "EEHHHGGC",
+      "HHHHBGGG",
+      "DHBBBGGA",
+      "DDDBBGAA",
+      "DDBBAAAA"
+    ],
+    "rotate": false,
+    "id": "square-288",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "HHHHEEEF",
+      "GHHIIIEF",
+      "GGIIEEEF",
+      "GGGIEDFF",
+      "GCIIDDBF",
+      "GCCCCDBB",
+      "AACCDDDB",
+      "AAAAABBB"
+    ],
+    "rotate": false,
+    "id": "square-289",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "FFFFDDDD",
+      "FIFCCDDD",
+      "IIIECCAA",
+      "BIIECAAA",
+      "BEEECAAA",
+      "BEGECCHH",
+      "BBGGGGGH",
+      "BBBHHHHH"
+    ],
+    "rotate": false,
+    "id": "square-290",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "DDDDIAAA",
+      "EBDDIIIA",
+      "EBBBBIIA",
+      "EEEBBIAA",
+      "GCECBIFF",
+      "GCCCCHHF",
+      "GGGCHHFF",
+      "GGGCHHHF"
+    ],
+    "rotate": false,
+    "id": "square-291",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "GGGFFFFF",
+      "GDDEEFFF",
+      "GDDDEECC",
+      "GGGDEECC",
+      "HHBEEACC",
+      "HHBIIAAC",
+      "HHBIIIAA",
+      "HBBBIAAA"
+    ],
+    "rotate": false,
+    "id": "square-292",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "CCCGGGGG",
+      "CECGGDDD",
+      "CEEEFDFD",
+      "EEEFFFFD",
+      "BBEBFIDD",
+      "BBBBFIII",
+      "AAAHHHII",
+      "AAAAHHHI"
+    ],
+    "rotate": false,
+    "id": "square-293",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "GGGEEEAA",
+      "BGGEEEEA",
+      "BBGGFAAA",
+      "BBDDFAFA",
+      "BDDDFFFF",
+      "BHDIICCC",
+      "HHDDIICC",
+      "HHHIIICC"
+    ],
+    "rotate": false,
+    "id": "square-294",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
   },
   {
     "n": 8,
@@ -1391,36 +4503,36 @@
   },
   {
     "n": 8,
-    "rotate": false,
     "layout": [
-      "GGAAADBB",
-      "GGAAADBB",
-      "GGAHHDBB",
-      "GGHHFDDD",
-      "FHHHFIII",
-      "FFFFFIII",
-      "EEEECCCI",
-      "EEECCCCI"
+      "HHHCCCBB",
+      "HHHCCCCB",
+      "HAAAACBB",
+      "AAFDDDBG",
+      "FFFDIDGG",
+      "FEEDIIGG",
+      "FFEEIGGG",
+      "EEEEIIII"
     ],
-    "id": "square-087",
+    "rotate": false,
+    "id": "square-295",
     "phase": 5,
     "tier": "Master",
-    "title": "No obvious beginning"
+    "title": "A patient arrangement"
   },
   {
     "n": 8,
-    "rotate": false,
     "layout": [
-      "AAAAAFHH",
-      "DDAAFFHH",
-      "DFFFFFHH",
-      "DIIIBBBB",
-      "DIIIBCCC",
-      "DEEEBBBC",
-      "EEEEGGCC",
-      "EGGGGGCC"
+      "IIIIEEEE",
+      "IDIDGGEE",
+      "IDDDGFFE",
+      "IDDDGGFF",
+      "ABBBGGHF",
+      "AABBCCHF",
+      "AACBCHHF",
+      "AACCCHHH"
     ],
-    "id": "square-088",
+    "rotate": false,
+    "id": "square-296",
     "phase": 5,
     "tier": "Master",
     "title": "A patient arrangement"
@@ -1429,55 +4541,91 @@
     "n": 8,
     "rotate": false,
     "layout": [
-      "DDDAFFFH",
-      "DAAAFFHH",
-      "DAAAFHHH",
-      "DIIIBBBB",
-      "DIEIBBCC",
-      "EIEIBGCC",
-      "EEEGGGCC",
+      "BAAAHHGG",
+      "BAAHHHGG",
+      "BBAAAHGG",
+      "BBBIIHGG",
+      "DDDIICCC",
+      "DDDIICCC",
+      "FDDIIEEE",
+      "FFFFFEEE"
+    ],
+    "id": "square-093",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A delicate balance"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "IIIICCCC",
+      "IIIICCFF",
+      "DDDAFFFF",
+      "DDAABFFE",
+      "DDABBBEE",
+      "DAAGBBEE",
+      "GAAGHHEH",
+      "GGGGHHHH"
+    ],
+    "rotate": false,
+    "id": "square-297",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "IIIAAAAG",
+      "IFFFAGAG",
+      "IIFFBGGG",
+      "IHFFBBGG",
+      "HHHEBBBB",
+      "CCHEEEEE",
+      "CCHDDEDE",
+      "CCHDDDDD"
+    ],
+    "rotate": false,
+    "id": "square-298",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "IIEEEAAA",
+      "IIEEBAAA",
+      "IIEBBCAF",
+      "IGBBCCCF",
+      "GGGBBCFF",
+      "GDGHBCCF",
+      "GDGHHFFF",
+      "DDDDHHHH"
+    ],
+    "rotate": false,
+    "id": "square-299",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "rotate": false,
+    "layout": [
+      "DDAAAFHH",
+      "DDAAAFHH",
+      "DDFFFFHH",
+      "DDFIBBBH",
+      "IIIIBBBH",
+      "EEEIBBCC",
+      "EEGIIGCC",
       "EEGGGGCC"
     ],
-    "id": "square-089",
+    "id": "square-096",
     "phase": 5,
     "tier": "Master",
-    "title": "Between the edges"
-  },
-  {
-    "n": 8,
-    "rotate": false,
-    "layout": [
-      "AAAAAFHH",
-      "DDDAAFHH",
-      "DDFFFFHH",
-      "DDFFBBBB",
-      "IIIEBCCC",
-      "IIIEBBBC",
-      "EEEEEGCC",
-      "EGGGGGCC"
-    ],
-    "id": "square-090",
-    "phase": 5,
-    "tier": "Master",
-    "title": "An intricate thought"
-  },
-  {
-    "n": 8,
-    "rotate": false,
-    "layout": [
-      "AAAAHHHG",
-      "BBAAHHHG",
-      "BBDAHGGG",
-      "BBDAHGGG",
-      "BBDIIICC",
-      "FDDIEECC",
-      "FDFIEEEC",
-      "FFFIEEEC"
-    ],
-    "id": "square-091",
-    "phase": 5,
-    "tier": "Master",
-    "title": "An elusive opening"
+    "title": "Almost within reach"
   },
   {
     "n": 8,
@@ -1501,19 +4649,145 @@
     "n": 8,
     "rotate": false,
     "layout": [
-      "BAAAHHGG",
-      "BAAHHHGG",
-      "BBAAAHGG",
-      "BBBIIHGG",
-      "DDDIICCC",
-      "DDDIICCC",
-      "FDDIIEEE",
-      "FFFFFEEE"
+      "GGAAADBB",
+      "GGAAADBB",
+      "GGHHHDBB",
+      "GGHHFDDI",
+      "FHHHFIDI",
+      "FFFFFIII",
+      "EEECCICI",
+      "EEECCCCC"
     ],
-    "id": "square-093",
+    "id": "square-095",
     "phase": 5,
     "tier": "Master",
-    "title": "A delicate balance"
+    "title": "A deeper puzzle"
+  },
+  {
+    "n": 8,
+    "rotate": false,
+    "layout": [
+      "GGAAADBB",
+      "GGAAADBB",
+      "GGAHHDBB",
+      "GGHHFDDD",
+      "FHHHFIII",
+      "FFFFFIII",
+      "EEEECCCI",
+      "EEECCCCI"
+    ],
+    "id": "square-087",
+    "phase": 5,
+    "tier": "Master",
+    "title": "No obvious beginning"
+  },
+  {
+    "n": 8,
+    "layout": [
+      "GGGIIIII",
+      "EEGGIIIB",
+      "EGGCCCBB",
+      "EEGCBBBB",
+      "EECCHHHF",
+      "EADDDHFF",
+      "AAADHHHF",
+      "AADDDDFF"
+    ],
+    "rotate": false,
+    "id": "square-300",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "rotate": false,
+    "layout": [
+      "GGAAADBB",
+      "GGAAADBB",
+      "GGHHHDBB",
+      "GGHHHDDD",
+      "EFFHHIII",
+      "EFFFFIII",
+      "EEECIICC",
+      "EEECCCCC"
+    ],
+    "id": "square-098",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A little persistence"
+  },
+  {
+    "n": 8,
+    "rotate": false,
+    "layout": [
+      "BAAAAAGG",
+      "BAAHHHGG",
+      "BBBHHHGG",
+      "BBBIICCC",
+      "DDDDICCC",
+      "FDDDIEEC",
+      "FIIIIEEE",
+      "FFFFFEEE"
+    ],
+    "id": "square-097",
+    "phase": 5,
+    "tier": "Master",
+    "title": "Every edge matters"
+  },
+  {
+    "n": 8,
+    "rotate": false,
+    "layout": [
+      "AAAAAFHH",
+      "DDAAFFHH",
+      "DFFFFFHH",
+      "DIIIBBBB",
+      "DIIIBCCC",
+      "DEEEBBBC",
+      "EEEEGGCC",
+      "EGGGGGCC"
+    ],
+    "id": "square-088",
+    "phase": 5,
+    "tier": "Master",
+    "title": "A patient arrangement"
+  },
+  {
+    "n": 8,
+    "rotate": false,
+    "layout": [
+      "AAAAHHHG",
+      "BBAAHHHG",
+      "BBDAHGGG",
+      "BBDAHGGG",
+      "BBDIIICC",
+      "FDDIEECC",
+      "FDFIEEEC",
+      "FFFIEEEC"
+    ],
+    "id": "square-091",
+    "phase": 5,
+    "tier": "Master",
+    "title": "An elusive opening"
+  },
+  {
+    "n": 8,
+    "rotate": false,
+    "layout": [
+      "AAAAAFHH",
+      "DDDAAFHH",
+      "DDFFFFHH",
+      "DDFFBBBB",
+      "IIIEBCCC",
+      "IIIEBBBC",
+      "EEEEEGCC",
+      "EGGGGGCC"
+    ],
+    "id": "square-090",
+    "phase": 5,
+    "tier": "Master",
+    "title": "An intricate thought"
   },
   {
     "n": 8,
@@ -1540,78 +4814,6 @@
       "GGAAADBB",
       "GGAAADBB",
       "GGHHHDBB",
-      "GGHHFDDI",
-      "FHHHFIDI",
-      "FFFFFIII",
-      "EEECCICI",
-      "EEECCCCC"
-    ],
-    "id": "square-095",
-    "phase": 5,
-    "tier": "Master",
-    "title": "A deeper puzzle"
-  },
-  {
-    "n": 8,
-    "rotate": false,
-    "layout": [
-      "DDAAAFHH",
-      "DDAAAFHH",
-      "DDFFFFHH",
-      "DDFIBBBH",
-      "IIIIBBBH",
-      "EEEIBBCC",
-      "EEGIIGCC",
-      "EEGGGGCC"
-    ],
-    "id": "square-096",
-    "phase": 5,
-    "tier": "Master",
-    "title": "Almost within reach"
-  },
-  {
-    "n": 8,
-    "rotate": false,
-    "layout": [
-      "BAAAAAGG",
-      "BAAHHHGG",
-      "BBBHHHGG",
-      "BBBIICCC",
-      "DDDDICCC",
-      "FDDDIEEC",
-      "FIIIIEEE",
-      "FFFFFEEE"
-    ],
-    "id": "square-097",
-    "phase": 5,
-    "tier": "Master",
-    "title": "Every edge matters"
-  },
-  {
-    "n": 8,
-    "rotate": false,
-    "layout": [
-      "GGAAADBB",
-      "GGAAADBB",
-      "GGHHHDBB",
-      "GGHHHDDD",
-      "EFFHHIII",
-      "EFFFFIII",
-      "EEECIICC",
-      "EEECCCCC"
-    ],
-    "id": "square-098",
-    "phase": 5,
-    "tier": "Master",
-    "title": "A little persistence"
-  },
-  {
-    "n": 8,
-    "rotate": false,
-    "layout": [
-      "GGAAADBB",
-      "GGAAADBB",
-      "GGHHHDBB",
       "GGHHFDDD",
       "FHHHFIII",
       "FFFFFICI",
@@ -1622,6 +4824,24 @@
     "phase": 5,
     "tier": "Master",
     "title": "The last opening"
+  },
+  {
+    "n": 8,
+    "rotate": false,
+    "layout": [
+      "DDDAFFFH",
+      "DAAAFFHH",
+      "DAAAFHHH",
+      "DIIIBBBB",
+      "DIEIBBCC",
+      "EIEIBGCC",
+      "EEEGGGCC",
+      "EEGGGGCC"
+    ],
+    "id": "square-089",
+    "phase": 5,
+    "tier": "Master",
+    "title": "Between the edges"
   },
   {
     "n": 8,

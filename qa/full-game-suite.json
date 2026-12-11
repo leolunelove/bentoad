@@ -1,0 +1,81 @@
+[
+  {
+    "test": "engine",
+    "result": {
+      "checks": 18857,
+      "levels": 300,
+      "status": "passed"
+    }
+  },
+  {
+    "test": "mobile",
+    "result": {
+      "mobile_geometry_checks": 19055,
+      "status": "passed"
+    }
+  },
+  {
+    "test": "progression",
+    "result": {
+      "progression_checks": 119394,
+      "status": "passed"
+    }
+  },
+  {
+    "test": "fixed-orientation",
+    "result": {
+      "levels": 300,
+      "status": "passed"
+    }
+  },
+  {
+    "test": "campaign",
+    "result": {
+      "campaign_levels": 300,
+      "legacy_save_round_trips": 74,
+      "independent_board_and_history_round_trip": true,
+      "phase_sizes": [
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "status": "passed"
+    }
+  },
+  {
+    "test": "motion",
+    "result": {
+      "motion_checks": 192,
+      "status": "passed"
+    }
+  },
+  {
+    "test": "layout",
+    "result": {
+      "responsive_layout_checks": 74612,
+      "campaign_levels": 300,
+      "status": "passed"
+    }
+  },
+  {
+    "test": "transfer",
+    "result": {
+      "transfer_checks": 177,
+      "legacy_round_trips": 74,
+      "boards_with_full_history": 300,
+      "status": "passed"
+    }
+  },
+  {
+    "test": "experience",
+    "result": {
+      "experience_checks": 666,
+      "existing_puzzles_retained": 100,
+      "expanded_save_migrations": 101,
+      "native_reward_lifecycles": 6,
+      "status": "passed"
+    }
+  }
+]

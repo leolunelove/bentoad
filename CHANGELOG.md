@@ -1,3 +1,11 @@
+## 2.0.0 — Full-game alpha
+
+- Expanded to 300 distinct fixed-orientation puzzles, five phases and fifteen chapters; retained the original 100 IDs and layouts.
+- Added demo/full-game website, phase/chapter collection, optional piece assists and device progress backup/merge.
+- Added installable/offline web assets and generated iOS/iPadOS/Android projects.
+- Prepared native AdMob test rewarded units and RevenueCat purchase/restore adapters. Production ads and purchases remain disabled pending account setup and device testing.
+- Preserved unlimited free Hint, Undo, Restart, branding and tactile interaction motion.
+
 # Changelog
 
 ## 1.8.0 — 2026-11-25

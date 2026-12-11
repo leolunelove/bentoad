@@ -1,6 +1,6 @@
 # bentoad
 
-A calm square-building puzzle designed for touch. Use every piece to fill the board, with no gaps or overlaps. One hundred levels grow from 3×3 to 8×8, with every piece already facing its fitting direction.
+A calm square-building puzzle designed for touch. Use every piece to fill the board, with no gaps or overlaps. Three hundred levels grow from 3×3 to 8×8, with every piece already facing its fitting direction.
 
 ## Approved brand direction
 
@@ -10,7 +10,7 @@ The new brand is **bentoad**, using **01 Soft toad**: the rounded toad mascot, l
 
 [Play bentoad](https://bentoad.leolune.fun/)
 
-Open `dist/index.html` in a browser. It is a complete, self-contained game with no dependencies or external assets. Or serve it locally:
+Open `standalone.html` in a browser for the complete self-contained game. `dist/` is the website, with a 12-puzzle demo at `/demo/` and full campaign at `/play/`. The game has no external runtime assets. Or serve it locally:
 
 ```sh
 python3 -m http.server 4173 --directory dist
@@ -34,9 +34,9 @@ Pickup grows over 120ms while preserving the visible grabbed cell. Drag movement
 
 ## Campaign
 
-Five phases contain twenty puzzles each: Learn (1–20), Connect (21–40), Compare (41–60), Plan (61–80), and Master (81–100). Boards grow from 3×3 to 8×8, with up to nine pieces. Each phase introduces its larger board or piece count gently, then increases structural ambiguity.
+Five phases contain sixty puzzles each: Learn (1–60), Connect (61–120), Compare (121–180), Plan (181–240), and Master (241–300). Each phase contains three chapters of twenty. Boards grow from 3×3 to 8×8, with up to nine pieces. Each phase introduces its larger board or piece count gently, then increases structural ambiguity.
 
-All 36 existing puzzle layouts retain stable IDs. Legacy completion marks and the current square migrate to those IDs even when the displayed level number changes. Unfinished arrangements and up to eighty Undo steps are saved separately for each visited puzzle. A legacy player retains access to their former current square and the newly inserted puzzles before it.
+All 100 existing puzzle layouts retain stable IDs. Legacy completion marks and the current square migrate to those IDs even when the displayed level number changes. Unfinished arrangements and up to eighty Undo steps are saved separately for each visited puzzle. A legacy player retains access to their former current square and the newly inserted puzzles before it.
 
 Five shuffled fixed-orientation exact-cover searches, concavity, rectangular clues and placement ambiguity inform the ordering. These are structural design aids rather than measured human difficulty ratings. Final calibration needs real-player sessions.
 
@@ -61,12 +61,17 @@ node tests/campaign.test.mjs
 node tests/motion.test.mjs
 node tests/layout.test.mjs
 node tests/transfer.test.mjs
+node tests/experience.test.mjs
 ```
 
-The grid engine accepts every valid tiling, rather than checking against a single prescribed solution. There are no accounts, analytics, network requests, or runtime packages.
+The grid engine accepts every valid tiling, rather than checking against a single prescribed solution. The web game has no accounts, external analytics, ad SDK or payment SDK. Local service-worker caching enables offline play. The origin-transfer bridge contacts the old site on first use of the new domain. Optional native services are isolated in `native/`.
 
 ## Hosting and verification
 
-GitHub Pages publishes `main:/` from [leolunelove/bentoad](https://github.com/leolunelove/bentoad). The main domain is `bentoad.leolune.fun`. Rebuild with `python3 build.py` and commit the source, root `index.html` and root `CNAME` together. `dist/` and `docs/` contain identical standalone copies. The old `leolunelove/squared` Pages site retains `squared.leolune.fun`, serving the save bridge and the original game at `/classic.html`. Only switch its index to the generated `legacy/index.html` after the new domain and transfer are verified.
+GitHub Pages publishes `main:/` from [leolunelove/bentoad](https://github.com/leolunelove/bentoad). The main domain is `bentoad.leolune.fun`. Rebuild with `python3 build.py` and commit the source, root `index.html` and root `CNAME` together. `dist/` and `docs/` contain identical website copies. `standalone.html` contains the single-file full game. The new domain is configured in Pages but DNS still needs completion before the game is reachable there. The old `leolunelove/squared` Pages site retains `squared.leolune.fun`, serving the save bridge and the original game at `/classic.html`. Only switch its index to the generated `legacy/index.html` after the new domain and transfer are verified.
 
 Browser layout and interaction checks are recorded in `verification.json`. Physical phone feel, audio, and haptics still require device testing.
+
+## Full-game alpha 2.0
+
+The campaign is now 300 puzzles across five phases and fifteen chapters. The website has separate demo and full-game routes, installable manifests, offline caches, chapter browsing, progress backup/import and optional piece assists. Existing free Hint, Undo and Restart remain unlimited. Native iOS/iPadOS and Android projects and test-ad/reward/purchase adapters are in [`native/`](native/README.md). Real ads and purchases are not active. See [`FULL-GAME-PLAN.md`](FULL-GAME-PLAN.md) for observed checks, remaining store work and ranked launch priorities.

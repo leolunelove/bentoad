@@ -1,51 +1,156 @@
 {
-  "date": "2026-11-25",
-  "build": "1.8.0",
-  "change": "Same-browser origin migration to bentoad.leolune.fun",
-  "unchanged_sha256": {
-    "engine.js": "e275fdd2152ca97e5c0fa28720abf624266f0fe48b40a5a0e409a59e4a7ee99b",
-    "motion.js": "825c5b5b174a76e834dd3977ce3f3f8098d7fe5fc8f7fadd0f9505b87d4b14f2",
-    "layout.js": "a40b344f6c96b6947bfbec3b135a130206175e1a54829a1499ddf3da47b0798d",
-    "levels.json": "9ca48bc39a90394f415d95912cdbf54043f3858c117f2285a4f475104c09913e"
+  "version": "2.0.0",
+  "date": "2026-12-11",
+  "state": "web alpha; native projects generated, not compiled",
+  "audience": "general, primarily 13+",
+  "campaign": {
+    "levels": 300,
+    "phases": 5,
+    "chapters": 15,
+    "original100Retained": true,
+    "humanDifficultyCalibrated": false
   },
-  "tests": {
-    "existing_seven_suites": "passed",
-    "transfer_checks": 177,
-    "legacy_save_round_trips": 74,
-    "boards_with_80_history_entries": 100
-  },
-  "browser_local": {
-    "automatic_cross_origin_transfer": true,
-    "completed_squares": 6,
-    "first_current_level": 7,
-    "sound_off_retained": true,
-    "original_history_undo_restored": true,
-    "two_independent_boards_retained": true,
-    "new_progress_survived_reload": true,
-    "blocked_frame_popup_recovery": true,
-    "originalFixture": {
-      "level": "07",
-      "remaining": "2 to go",
-      "sound": "false"
+  "checks": [
+    {
+      "test": "engine",
+      "result": {
+        "checks": 18857,
+        "levels": 300,
+        "status": "passed"
+      }
     },
-    "currentFixture": {
-      "level": "25",
-      "remaining": "4 to go",
-      "sound": "false"
+    {
+      "test": "mobile",
+      "result": {
+        "mobile_geometry_checks": 19055,
+        "status": "passed"
+      }
+    },
+    {
+      "test": "progression",
+      "result": {
+        "progression_checks": 119394,
+        "status": "passed"
+      }
+    },
+    {
+      "test": "fixed-orientation",
+      "result": {
+        "levels": 300,
+        "status": "passed"
+      }
+    },
+    {
+      "test": "campaign",
+      "result": {
+        "campaign_levels": 300,
+        "legacy_save_round_trips": 74,
+        "independent_board_and_history_round_trip": true,
+        "phase_sizes": [
+          60,
+          60,
+          60,
+          60,
+          60
+        ],
+        "status": "passed"
+      }
+    },
+    {
+      "test": "motion",
+      "result": {
+        "motion_checks": 192,
+        "status": "passed"
+      }
+    },
+    {
+      "test": "layout",
+      "result": {
+        "responsive_layout_checks": 74612,
+        "campaign_levels": 300,
+        "status": "passed"
+      }
+    },
+    {
+      "test": "transfer",
+      "result": {
+        "transfer_checks": 177,
+        "legacy_round_trips": 74,
+        "boards_with_full_history": 300,
+        "status": "passed"
+      }
+    },
+    {
+      "test": "experience",
+      "result": {
+        "experience_checks": 666,
+        "existing_puzzles_retained": 100,
+        "expanded_save_migrations": 101,
+        "native_reward_lifecycles": 6,
+        "status": "passed"
+      }
     }
+  ],
+  "browser": {
+    "engine": "Codex in-app browser",
+    "sizes": [
+      [
+        320,
+        568
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        768,
+        1024
+      ],
+      [
+        1440,
+        900
+      ]
+    ],
+    "observed": [
+      "drag and snap",
+      "first-square completion",
+      "free hint",
+      "piece assist and persisted balance",
+      "phase and chapter selection through 300",
+      "sample 100-level save resumes same stable puzzle at new level 141 with 45 completion marks and two placed pieces",
+      "Undo and reload",
+      "demo to full-game transition",
+      "offline reload and Hint with local server stopped"
+    ],
+    "limitations": [
+      "Physical touch, sound and haptics not tested",
+      "Native AdMob/purchases not run on device",
+      "Actual backup file download/import UI not verified; data parsing/merge tested",
+      "Not a human playthrough of all 300 puzzles"
+    ]
   },
-  "transfer": {
-    "source": "https://squared.leolune.fun",
-    "target": "https://bentoad.leolune.fun",
-    "save_key": "squared-save-v1",
-    "original_retained": true,
-    "newer_destination_work_preferred": true,
-    "transport": "Exact-origin postMessage; no save data in URLs or on a server",
-    "popup_recovery_tested": true
+  "native": {
+    "capacitor": "9.1.1",
+    "iosProject": true,
+    "androidProject": true,
+    "javascriptBundle": true,
+    "pluginSync": true,
+    "nativeCompilation": false,
+    "blockers": [
+      "Full Xcode missing",
+      "Java runtime/Android SDK missing",
+      "Signing and store/ad accounts not configured"
+    ],
+    "ads": "Google dedicated test units only",
+    "purchases": "disabled until store and RevenueCat configuration"
   },
-  "publication": {
-    "status": "awaiting_dns_and_live_transfer_verification",
-    "new_repository": "https://github.com/leolunelove/bentoad",
-    "old_index_unchanged_until_verified": true
+  "hosting": {
+    "target": "bentoad.leolune.fun",
+    "dns": "did not resolve at check on 2026-12-11",
+    "legacy": "squared.leolune.fun original 1.7 remains available"
   }
 }

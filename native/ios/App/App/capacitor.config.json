@@ -1,0 +1,20 @@
+{
+	"appId": "fun.leolune.bentoad",
+	"appName": "bentoad",
+	"webDir": "www",
+	"backgroundColor": "#f6f6f1",
+	"ios": {
+		"contentInset": "never",
+		"preferredContentMode": "mobile",
+		"backgroundColor": "#f6f6f1"
+	},
+	"android": {
+		"backgroundColor": "#f6f6f1"
+	},
+	"packageClassList": [
+		"AdMobPlugin",
+		"FilesystemPlugin",
+		"SharePlugin",
+		"PurchasesPlugin"
+	]
+}

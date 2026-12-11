@@ -1,0 +1,2105 @@
+{
+  "fixed_orientation_levels": [
+    {
+      "level": 1,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 2
+    },
+    {
+      "level": 2,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 4
+    },
+    {
+      "level": 3,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 4
+    },
+    {
+      "level": 4,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 5,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 6,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 9
+    },
+    {
+      "level": 7,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 8,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 9,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 10,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 11,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 12,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 13,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 14,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 15,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 16,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 17,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 18,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 19,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 20,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 21,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 22,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 23,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 24,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 25,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 26,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 27,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 28,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 29,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 30,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 7
+    },
+    {
+      "level": 31,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 32,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 7
+    },
+    {
+      "level": 33,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 7
+    },
+    {
+      "level": 34,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 35,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 36,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 37,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 38,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 39,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 9
+    },
+    {
+      "level": 40,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 41,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 7
+    },
+    {
+      "level": 42,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 43,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 11
+    },
+    {
+      "level": 44,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 5
+    },
+    {
+      "level": 45,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 46,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 47,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 9
+    },
+    {
+      "level": 48,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 7
+    },
+    {
+      "level": 49,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 50,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 19
+    },
+    {
+      "level": 51,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 9
+    },
+    {
+      "level": 52,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 53,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 18
+    },
+    {
+      "level": 54,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 55,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 16
+    },
+    {
+      "level": 56,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 19
+    },
+    {
+      "level": 57,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 12
+    },
+    {
+      "level": 58,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 59,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 21
+    },
+    {
+      "level": 60,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 13
+    },
+    {
+      "level": 61,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 62,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 63,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 64,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 65,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 66,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 67,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 68,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 69,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 70,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 71,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 72,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 73,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 74,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 75,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 7
+    },
+    {
+      "level": 76,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 9
+    },
+    {
+      "level": 77,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 78,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 7
+    },
+    {
+      "level": 79,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 7
+    },
+    {
+      "level": 80,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 81,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 9
+    },
+    {
+      "level": 82,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 83,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 84,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 7
+    },
+    {
+      "level": 85,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 86,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 87,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 88,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 6
+    },
+    {
+      "level": 89,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 7
+    },
+    {
+      "level": 90,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 91,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 7
+    },
+    {
+      "level": 92,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 93,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 94,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 42
+    },
+    {
+      "level": 95,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 11
+    },
+    {
+      "level": 96,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 17
+    },
+    {
+      "level": 97,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 98,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 99,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 17
+    },
+    {
+      "level": 100,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 101,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 50
+    },
+    {
+      "level": 102,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 9
+    },
+    {
+      "level": 103,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 104,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 23
+    },
+    {
+      "level": 105,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 16
+    },
+    {
+      "level": 106,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 107,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 108,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 21
+    },
+    {
+      "level": 109,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 110,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 20
+    },
+    {
+      "level": 111,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 21
+    },
+    {
+      "level": 112,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 15
+    },
+    {
+      "level": 113,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 16
+    },
+    {
+      "level": 114,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 115,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 11
+    },
+    {
+      "level": 116,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 44
+    },
+    {
+      "level": 117,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 8
+    },
+    {
+      "level": 118,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 29
+    },
+    {
+      "level": 119,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 52
+    },
+    {
+      "level": 120,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 34
+    },
+    {
+      "level": 121,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 13
+    },
+    {
+      "level": 122,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 16
+    },
+    {
+      "level": 123,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 28
+    },
+    {
+      "level": 124,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 9
+    },
+    {
+      "level": 125,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 26
+    },
+    {
+      "level": 126,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 11
+    },
+    {
+      "level": 127,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 12
+    },
+    {
+      "level": 128,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 13
+    },
+    {
+      "level": 129,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 25
+    },
+    {
+      "level": 130,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 9
+    },
+    {
+      "level": 131,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 23
+    },
+    {
+      "level": 132,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 35
+    },
+    {
+      "level": 133,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 34
+    },
+    {
+      "level": 134,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 27
+    },
+    {
+      "level": 135,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 13
+    },
+    {
+      "level": 136,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 20
+    },
+    {
+      "level": 137,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 30
+    },
+    {
+      "level": 138,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 16
+    },
+    {
+      "level": 139,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 26
+    },
+    {
+      "level": 140,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 17
+    },
+    {
+      "level": 141,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 49
+    },
+    {
+      "level": 142,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 52
+    },
+    {
+      "level": 143,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 26
+    },
+    {
+      "level": 144,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 59
+    },
+    {
+      "level": 145,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 11
+    },
+    {
+      "level": 146,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 28
+    },
+    {
+      "level": 147,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 24
+    },
+    {
+      "level": 148,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 38
+    },
+    {
+      "level": 149,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 26
+    },
+    {
+      "level": 150,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 12
+    },
+    {
+      "level": 151,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 18
+    },
+    {
+      "level": 152,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 9
+    },
+    {
+      "level": 153,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 25
+    },
+    {
+      "level": 154,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 23
+    },
+    {
+      "level": 155,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 31
+    },
+    {
+      "level": 156,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 41
+    },
+    {
+      "level": 157,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 18
+    },
+    {
+      "level": 158,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 11
+    },
+    {
+      "level": 159,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 20
+    },
+    {
+      "level": 160,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 37
+    },
+    {
+      "level": 161,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 28
+    },
+    {
+      "level": 162,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 20
+    },
+    {
+      "level": 163,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 76
+    },
+    {
+      "level": 164,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 10
+    },
+    {
+      "level": 165,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 46
+    },
+    {
+      "level": 166,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 26
+    },
+    {
+      "level": 167,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 39
+    },
+    {
+      "level": 168,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 40
+    },
+    {
+      "level": 169,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 23
+    },
+    {
+      "level": 170,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 33
+    },
+    {
+      "level": 171,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 125
+    },
+    {
+      "level": 172,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 46
+    },
+    {
+      "level": 173,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 63
+    },
+    {
+      "level": 174,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 15
+    },
+    {
+      "level": 175,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 68
+    },
+    {
+      "level": 176,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 85
+    },
+    {
+      "level": 177,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 37
+    },
+    {
+      "level": 178,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 111
+    },
+    {
+      "level": 179,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 44
+    },
+    {
+      "level": 180,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 101
+    },
+    {
+      "level": 181,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 182,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 10
+    },
+    {
+      "level": 183,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 11
+    },
+    {
+      "level": 184,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 9
+    },
+    {
+      "level": 185,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 19
+    },
+    {
+      "level": 186,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 187,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 18
+    },
+    {
+      "level": 188,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 11
+    },
+    {
+      "level": 189,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 21
+    },
+    {
+      "level": 190,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 191,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 18
+    },
+    {
+      "level": 192,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 18
+    },
+    {
+      "level": 193,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 21
+    },
+    {
+      "level": 194,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 11
+    },
+    {
+      "level": 195,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 20
+    },
+    {
+      "level": 196,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 15
+    },
+    {
+      "level": 197,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 12
+    },
+    {
+      "level": 198,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 17
+    },
+    {
+      "level": 199,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 16
+    },
+    {
+      "level": 200,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 12
+    },
+    {
+      "level": 201,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 20
+    },
+    {
+      "level": 202,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 22
+    },
+    {
+      "level": 203,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 15
+    },
+    {
+      "level": 204,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 15
+    },
+    {
+      "level": 205,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 56
+    },
+    {
+      "level": 206,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 26
+    },
+    {
+      "level": 207,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 12
+    },
+    {
+      "level": 208,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 11
+    },
+    {
+      "level": 209,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 12
+    },
+    {
+      "level": 210,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 23
+    },
+    {
+      "level": 211,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 26
+    },
+    {
+      "level": 212,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 28
+    },
+    {
+      "level": 213,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 42
+    },
+    {
+      "level": 214,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 33
+    },
+    {
+      "level": 215,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 13
+    },
+    {
+      "level": 216,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 26
+    },
+    {
+      "level": 217,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 30
+    },
+    {
+      "level": 218,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 51
+    },
+    {
+      "level": 219,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 16
+    },
+    {
+      "level": 220,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 37
+    },
+    {
+      "level": 221,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 42
+    },
+    {
+      "level": 222,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 23
+    },
+    {
+      "level": 223,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 127
+    },
+    {
+      "level": 224,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 40
+    },
+    {
+      "level": 225,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 109
+    },
+    {
+      "level": 226,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 227,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 22
+    },
+    {
+      "level": 228,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 72
+    },
+    {
+      "level": 229,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 15
+    },
+    {
+      "level": 230,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 57
+    },
+    {
+      "level": 231,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 28
+    },
+    {
+      "level": 232,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 31
+    },
+    {
+      "level": 233,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 98
+    },
+    {
+      "level": 234,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 37
+    },
+    {
+      "level": 235,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 66
+    },
+    {
+      "level": 236,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 182
+    },
+    {
+      "level": 237,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 27
+    },
+    {
+      "level": 238,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 117
+    },
+    {
+      "level": 239,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 96
+    },
+    {
+      "level": 240,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 41
+    },
+    {
+      "level": 241,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 16
+    },
+    {
+      "level": 242,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 10
+    },
+    {
+      "level": 243,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 9
+    },
+    {
+      "level": 244,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 245,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 13
+    },
+    {
+      "level": 246,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 247,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 248,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 25
+    },
+    {
+      "level": 249,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 21
+    },
+    {
+      "level": 250,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 251,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 27
+    },
+    {
+      "level": 252,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 13
+    },
+    {
+      "level": 253,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 254,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 34
+    },
+    {
+      "level": 255,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 256,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 19
+    },
+    {
+      "level": 257,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 258,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 16
+    },
+    {
+      "level": 259,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 17
+    },
+    {
+      "level": 260,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 27
+    },
+    {
+      "level": 261,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 24
+    },
+    {
+      "level": 262,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 21
+    },
+    {
+      "level": 263,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 45
+    },
+    {
+      "level": 264,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 22
+    },
+    {
+      "level": 265,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 31
+    },
+    {
+      "level": 266,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 12
+    },
+    {
+      "level": 267,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 39
+    },
+    {
+      "level": 268,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 22
+    },
+    {
+      "level": 269,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 20
+    },
+    {
+      "level": 270,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 10
+    },
+    {
+      "level": 271,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 15
+    },
+    {
+      "level": 272,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 13
+    },
+    {
+      "level": 273,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 20
+    },
+    {
+      "level": 274,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 12
+    },
+    {
+      "level": 275,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 38
+    },
+    {
+      "level": 276,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 12
+    },
+    {
+      "level": 277,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 28
+    },
+    {
+      "level": 278,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 14
+    },
+    {
+      "level": 279,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 12
+    },
+    {
+      "level": 280,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 13
+    },
+    {
+      "level": 281,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 26
+    },
+    {
+      "level": 282,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 54
+    },
+    {
+      "level": 283,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 380
+    },
+    {
+      "level": 284,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 59
+    },
+    {
+      "level": 285,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 65
+    },
+    {
+      "level": 286,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 44
+    },
+    {
+      "level": 287,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 98
+    },
+    {
+      "level": 288,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 50
+    },
+    {
+      "level": 289,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 145
+    },
+    {
+      "level": 290,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 130
+    },
+    {
+      "level": 291,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 51
+    },
+    {
+      "level": 292,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 80
+    },
+    {
+      "level": 293,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 144
+    },
+    {
+      "level": 294,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 19
+    },
+    {
+      "level": 295,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 115
+    },
+    {
+      "level": 296,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 20
+    },
+    {
+      "level": 297,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 27
+    },
+    {
+      "level": 298,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 262
+    },
+    {
+      "level": 299,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 119
+    },
+    {
+      "level": 300,
+      "solvableWithoutRotation": true,
+      "saveMigration": true,
+      "workerHint": true,
+      "solverNodes": 147
+    }
+  ],
+  "status": "passed"
+}

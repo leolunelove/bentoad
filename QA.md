@@ -1,3 +1,7 @@
+# Full-game alpha 2.0 verification
+
+See `qa/full-game-verification.json` and `qa/full-game-suite.json`. All nine automated suites pass against 300 levels; native SDK lifecycle logic is tested with an injected SDK, not live ad playback. Browser viewport checks are not physical-device tests. Offline reload was tested with the preview server stopped. Native compilation, actual purchases, physical audio/haptics and actual backup file download/import UI remain unverified.
+
 # Domain move verification — 1.8.0
 
 All seven existing suites pass, and 177 save-transfer checks pass. Legacy versions 1 and 2 retain completion/current-level identity across 74 round trips. A large save retains all 100 boards and all 80 Undo entries on each board. Conflicting new-address boards and settings take priority, while earned completions are unioned. Invalid payloads, unrelated origins/windows/nonces and failed writes do not mark an import complete.

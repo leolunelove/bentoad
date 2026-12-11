@@ -1,0 +1,156 @@
+{
+  "version": "2.0.0",
+  "date": "2026-12-11",
+  "state": "web alpha; native projects generated, not compiled",
+  "audience": "general, primarily 13+",
+  "campaign": {
+    "levels": 300,
+    "phases": 5,
+    "chapters": 15,
+    "original100Retained": true,
+    "humanDifficultyCalibrated": false
+  },
+  "checks": [
+    {
+      "test": "engine",
+      "result": {
+        "checks": 18857,
+        "levels": 300,
+        "status": "passed"
+      }
+    },
+    {
+      "test": "mobile",
+      "result": {
+        "mobile_geometry_checks": 19055,
+        "status": "passed"
+      }
+    },
+    {
+      "test": "progression",
+      "result": {
+        "progression_checks": 119394,
+        "status": "passed"
+      }
+    },
+    {
+      "test": "fixed-orientation",
+      "result": {
+        "levels": 300,
+        "status": "passed"
+      }
+    },
+    {
+      "test": "campaign",
+      "result": {
+        "campaign_levels": 300,
+        "legacy_save_round_trips": 74,
+        "independent_board_and_history_round_trip": true,
+        "phase_sizes": [
+          60,
+          60,
+          60,
+          60,
+          60
+        ],
+        "status": "passed"
+      }
+    },
+    {
+      "test": "motion",
+      "result": {
+        "motion_checks": 192,
+        "status": "passed"
+      }
+    },
+    {
+      "test": "layout",
+      "result": {
+        "responsive_layout_checks": 74612,
+        "campaign_levels": 300,
+        "status": "passed"
+      }
+    },
+    {
+      "test": "transfer",
+      "result": {
+        "transfer_checks": 177,
+        "legacy_round_trips": 74,
+        "boards_with_full_history": 300,
+        "status": "passed"
+      }
+    },
+    {
+      "test": "experience",
+      "result": {
+        "experience_checks": 666,
+        "existing_puzzles_retained": 100,
+        "expanded_save_migrations": 101,
+        "native_reward_lifecycles": 6,
+        "status": "passed"
+      }
+    }
+  ],
+  "browser": {
+    "engine": "Codex in-app browser",
+    "sizes": [
+      [
+        320,
+        568
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        768,
+        1024
+      ],
+      [
+        1440,
+        900
+      ]
+    ],
+    "observed": [
+      "drag and snap",
+      "first-square completion",
+      "free hint",
+      "piece assist and persisted balance",
+      "phase and chapter selection through 300",
+      "sample 100-level save resumes same stable puzzle at new level 141 with 45 completion marks and two placed pieces",
+      "Undo and reload",
+      "demo to full-game transition",
+      "offline reload and Hint with local server stopped"
+    ],
+    "limitations": [
+      "Physical touch, sound and haptics not tested",
+      "Native AdMob/purchases not run on device",
+      "Actual backup file download/import UI not verified; data parsing/merge tested",
+      "Not a human playthrough of all 300 puzzles"
+    ]
+  },
+  "native": {
+    "capacitor": "9.1.1",
+    "iosProject": true,
+    "androidProject": true,
+    "javascriptBundle": true,
+    "pluginSync": true,
+    "nativeCompilation": false,
+    "blockers": [
+      "Full Xcode missing",
+      "Java runtime/Android SDK missing",
+      "Signing and store/ad accounts not configured"
+    ],
+    "ads": "Google dedicated test units only",
+    "purchases": "disabled until store and RevenueCat configuration"
+  },
+  "hosting": {
+    "target": "bentoad.leolune.fun",
+    "dns": "did not resolve at check on 2026-12-11",
+    "legacy": "squared.leolune.fun original 1.7 remains available"
+  }
+}

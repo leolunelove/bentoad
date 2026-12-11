@@ -1,0 +1,18 @@
+{
+  "ads": {
+    "enabled": true,
+    "testing": true,
+    "iosAppId": "ca-app-pub-3940256099942544~1458002511",
+    "androidAppId": "ca-app-pub-3940256099942544~3347511713",
+    "iosRewardedId": "ca-app-pub-3940256099942544/1712485313",
+    "androidRewardedId": "ca-app-pub-3940256099942544/5224354917"
+  },
+  "purchases": {
+    "enabled": false,
+    "iosPublicKey": "",
+    "androidPublicKey": "",
+    "entitlement": "ad_free",
+    "productId": "fun.leolune.bentoad.adfree"
+  },
+  "audience": "general-13-plus"
+}

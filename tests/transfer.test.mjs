@@ -34,12 +34,12 @@ for(let count=0;count<=36;count++)for(const version of [1,2]){
  const out=restoreCampaign(mergeTransferredProgress(old,null,levels),levels),expected=restoreCampaign(old,levels);
  assert.deepEqual(out.completed,expected.completed);assert.equal(out.levelIndex,expected.levelIndex);checks+=2;
 }
-// Large saves travel as messages rather than URL fragments, keeping all 100 board histories.
-const allBoards={};for(let i=0;i<100;i++)allBoards[levels[i].id]={...arrangement(i,1),history:Array.from({length:80},()=>snapshot(i,0))};
+// Large saves travel as messages rather than URL fragments, keeping all 300 board histories.
+const allBoards={};for(let i=0;i<levels.length;i++)allBoards[levels[i].id]={...arrangement(i,1),history:Array.from({length:80},()=>snapshot(i,0))};
 const large=save(99,Array.from({length:40},(_,i)=>i),allBoards);
 const restored=mergeTransferredProgress(parseTransferredSave(JSON.stringify(large)),null,levels);
-check(Object.keys(restored.boards).length===100,'Every saved board is retained');
-check(Object.values(restored.boards).every(b=>b.history.length===80),'Full Undo history survives on all 100 boards');
+check(Object.keys(restored.boards).length===levels.length,'Every saved board is retained');
+check(Object.values(restored.boards).every(b=>b.history.length===80),'Full Undo history survives on all 300 boards');
 const source={},nonce='transfer-nonce-123456';
 const good={origin:'https://squared.leolune.fun',source,data:{type:'bentoad-save-response',nonce,save:JSON.stringify(original)}};
 check(acceptTransferMessage(good,source,nonce),'Expected source, origin, type and nonce are accepted');
@@ -52,4 +52,4 @@ check(JSON.parse(store.get('squared-save-v1')).currentId===first.id,'The canonic
 const failing={setItem(){throw new Error('quota');},getItem(){return null;}};
 assert.throws(()=>commitTransferredSave(failing,'squared-save-v1','{}'));checks++;
 assert.deepEqual(original,originalCopy);checks++;
-console.log(JSON.stringify({transfer_checks:checks,legacy_round_trips:74,boards_with_full_history:100,status:'passed'}));
+console.log(JSON.stringify({transfer_checks:checks,legacy_round_trips:74,boards_with_full_history:levels.length,status:'passed'}));

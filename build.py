@@ -1,35 +1,52 @@
 from pathlib import Path
-import base64
-import json
+import base64, hashlib, json, shutil
 from urllib.parse import quote
-root = Path(__file__).resolve().parent
-src = root / 'src'
-levels = json.loads((src / 'levels.json').read_text())
-engine = (src / 'engine.js').read_text().replace('export ', '')
-motion = (src / 'motion.js').read_text().replace('export ', '')
-layout = (src / 'layout.js').read_text().replace('export ', '')
-transfer = (src / 'transfer.js').read_text().replace('export ', '')
-transfer = '\n'.join(line for line in transfer.splitlines() if not line.startswith('import '))
-app = (src / 'app.js').read_text()
-game = 'const LEVEL_DATA=' + json.dumps(levels, separators=(',', ':')) + ';\n' + engine + '\n' + motion + '\n' + layout + '\n' + transfer + '\n(async()=>{\n' + app + '\n})();'
-html = (src / 'template.html').read_text().replace('/* STYLES */', (src / 'style.css').read_text()).replace('/* GAME */', game).replace('TOTAL_LEVELS', str(len(levels)))
-brand = root / 'brand'
-svg = lambda name: (brand / name).read_text().strip().replace('<svg ', '<svg aria-hidden="true" focusable="false" ', 1)
-html = html.replace('BRAND_MARK', svg('toad.svg')).replace('BRAND_WORDMARK', svg('wordmark.svg'))
-html = html.replace('BRAND_FAVICON', 'data:image/svg+xml,' + quote((brand / 'app-icon.svg').read_text(), safe=''))
-html = html.replace('BRAND_TOUCH_ICON', 'data:image/png;base64,' + base64.b64encode((brand / 'apple-touch-icon.png').read_bytes()).decode())
-for directory in ('dist', 'docs'):
-    (root / directory).mkdir(exist_ok=True)
-    (root / directory / 'index.html').write_text(html)
-(root / 'docs' / 'CNAME').write_text('bentoad.leolune.fun\n')
-(root / 'docs' / '.nojekyll').touch()
-(root / 'index.html').write_text(html)
-(root / 'CNAME').write_text('bentoad.leolune.fun\n')
-(root / '.nojekyll').touch()
-legacy = root / 'legacy'
-legacy.mkdir(exist_ok=True)
-(legacy / 'index.html').write_text((src / 'moved.html').read_text())
-(legacy / 'save-bridge.html').write_text((src / 'save-bridge.html').read_text())
-(legacy / 'CNAME').write_text('squared.leolune.fun\n')
-(legacy / '.nojekyll').touch()
-print(f'Built standalone game: {len(html.encode()):,} bytes, {len(levels)} levels')
+root=Path(__file__).resolve().parent
+src=root/'src'; brand=root/'brand'
+levels=json.loads((src/'levels.json').read_text())
+modules=[]
+for name in ('engine','motion','layout','transfer','experience'):
+    code=(src/f'{name}.js').read_text().replace('export ','')
+    modules.append('\n'.join(line for line in code.splitlines() if not line.startswith('import ')))
+shared='\n'.join(modules)
+app=(src/'app.js').read_text()
+def branded(html):
+    for token,name in [('BRAND_MARK','toad.svg'),('BRAND_WORDMARK','wordmark.svg')]:
+        svg=(brand/name).read_text().strip().replace('<svg ','<svg aria-hidden="true" focusable="false" ',1)
+        html=html.replace(token,svg)
+    return html.replace('BRAND_FAVICON','data:image/svg+xml,'+quote((brand/'app-icon.svg').read_text(),safe='')).replace('BRAND_TOUCH_ICON','data:image/png;base64,'+base64.b64encode((brand/'apple-touch-icon.png').read_bytes()).decode())
+def game(mode,selected):
+    code='const BUILD_MODE='+json.dumps(mode)+';\nconst LEVEL_DATA='+json.dumps(selected,separators=(',',':'))+';\n'+shared+'\n(async()=>{\n'+app+'\n})();'
+    html=(src/'template.html').read_text().replace('/* STYLES */',(src/'style.css').read_text()).replace('/* GAME */',code).replace('TOTAL_LEVELS',str(len(selected)))
+    return branded(html)
+full=game('full',levels);demo=game('demo',levels[:12]);home=branded((src/'home.html').read_text())
+cache_id=hashlib.sha256((full+demo).encode()).hexdigest()[:12]
+for target in ('dist','docs','.'):
+    out=root/target;out.mkdir(exist_ok=True)
+    (out/'index.html').write_text(home)
+    for name,html in [('play',full),('demo',demo)]:
+        dest=out/name;dest.mkdir(exist_ok=True);(dest/'index.html').write_text(html)
+        manifest={'id':'./','name':'bentoad','short_name':'bentoad','description':'A little piece of calm.','start_url':'./','scope':'./','display':'standalone','background_color':'#f6f6f1','theme_color':'#f6f6f1','icons':[{'src':'icon-192.png','sizes':'192x192','type':'image/png'},{'src':'icon-512.png','sizes':'512x512','type':'image/png'}]}
+        (dest/'manifest.webmanifest').write_text(json.dumps(manifest,indent=2)+'\n')
+        from PIL import Image
+        icon=Image.open(brand/'apple-touch-icon.png')
+        for size in (192,512):icon.resize((size,size),Image.Resampling.LANCZOS if hasattr(Image,'Resampling') else Image.LANCZOS).save(dest/f'icon-{size}.png')
+        sw='''const CACHE='bentoad-MODE-VERSION';
+const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS))));
+self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('bentoad-MODE-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',event=>{
+ const url=new URL(event.request.url);if(event.request.method!=='GET'||url.origin!==self.location.origin||!url.pathname.startsWith(new URL('./',self.location).pathname))return;
+ if(event.request.mode==='navigate')event.respondWith(fetch(event.request).then(response=>{if(response.ok){const copy=response.clone();event.waitUntil(caches.open(CACHE).then(cache=>cache.put('./index.html',copy)));}return response;}).catch(()=>caches.match('./index.html')));
+ else event.respondWith(caches.match(event.request).then(cached=>cached||fetch(event.request)));
+});
+'''.replace('MODE',name).replace('VERSION',cache_id)
+        (dest/'sw.js').write_text(sw)
+    (out/'CNAME').write_text('bentoad.leolune.fun\n');(out/'.nojekyll').touch()
+(root/'standalone.html').write_text(full)
+native=root/'native/www';native.mkdir(parents=True,exist_ok=True)
+(native/'index.html').write_text(full.replace('<script>/* GAME */','<script>/* GAME */') .replace('<script>const BUILD_MODE','<script src="./native-services.js"></script><script>const BUILD_MODE'))
+# Native bundle is generated by native/build.mjs after npm ci.
+legacy=root/'legacy';legacy.mkdir(exist_ok=True)
+(legacy/'index.html').write_text((src/'moved.html').read_text());(legacy/'save-bridge.html').write_text((src/'save-bridge.html').read_text());(legacy/'CNAME').write_text('squared.leolune.fun\n');(legacy/'.nojekyll').touch()
+print(f'Built full game ({len(full.encode()):,} bytes, {len(levels)} levels), 12-level demo, website, offline assets and native web content.')

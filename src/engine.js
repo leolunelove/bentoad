@@ -23,7 +23,7 @@ export function restoreProgress(saved,count){
   const levelIndex=Math.min(unlocked,Math.max(0,Number.isInteger(saved?.current)?saved.current:0));
   return {completed,unlocked,levelIndex};
 }
-export const PHASES=['Learn','Connect','Compare','Plan','Master'].map((name,index)=>({id:index+1,name,start:index*20,end:index*20+19}));
+export const PHASES=['Learn','Connect','Compare','Plan','Master'].map((name,index)=>({id:index+1,name,start:index*60,end:index*60+59}));
 // Stable puzzle IDs separate earned progress from the campaign's display order.
 export function restoreCampaign(saved,levels){
   const byId=new Map(levels.map((l,i)=>[l.id,i])),legacy=new Map(levels.filter(l=>Number.isInteger(l.legacyIndex)).map(l=>[l.legacyIndex,byId.get(l.id)]));
